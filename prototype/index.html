@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>@familia.cuccina</title>
+<meta name="description" content="Prototyp: Die Geschichte der Familie Cuccina als Social-Media-Welt von 1571.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#efe2c4; --paper2:#e6d5b0; --paper3:#f6ecd6;
+  --ink:#2b1d12; --ink2:#5a4532; --ink3:#8a7357;
+  --red:#a8162a; --red2:#7c0f1e; --gold:#a8843a;
+  --line:rgba(60,40,20,.22);
+  --serif:"EB Garamond", Georgia, serif;
+  --display:"IM Fell English", "EB Garamond", Georgia, serif;
+  --hand:"Caveat", "Segoe Print", cursive;
+  --bar:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:var(--serif); color:var(--ink); background:var(--paper);
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(255,250,235,.7), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(150,110,60,.18), transparent 60%),
+    radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(90,60,25,.25) 100%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .12  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  background-attachment:fixed;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+/* ---------- top bar ---------- */
+.bar{position:fixed;inset:0 0 auto 0;height:var(--bar);z-index:20;display:flex;align-items:center;gap:16px;padding:0 clamp(12px,3vw,32px);
+  background:linear-gradient(var(--paper3), rgba(239,226,196,.92));border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.logo{font-family:var(--display);font-size:clamp(22px,3vw,30px);letter-spacing:.5px;display:flex;align-items:baseline;gap:2px;white-space:nowrap}
+.logo .at{color:var(--red);font-size:1.35em;line-height:0;transform:translateY(.06em);display:inline-block;font-style:italic}
+.tag{font-family:var(--display);font-style:italic;color:var(--ink3);font-size:15px;white-space:nowrap}
+.spacer{flex:1}
+.ibtn{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:rgba(255,250,235,.5);transition:transform .15s, background .15s}
+.ibtn:hover{background:rgba(255,250,235,.95);transform:translateY(-1px)}
+.ibtn svg{width:22px;height:22px}
+.back{visibility:hidden}
+.back.on{visibility:visible}
+@media (max-width:560px){.tag{display:none}}
+
+main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
+.view{animation:fade .35s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* ---------- explore grid ---------- */
+.explore{max-width:min(1100px, calc((100vh - var(--bar) - 120px) * 1.0 + 0px));margin:0 auto}
+.explore-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:0 0 14px}
+.explore-head h1{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.2vw,36px)}
+.explore-head p{font-style:italic;color:var(--ink2);font-size:16px}
+.shuffle{font-family:var(--display);font-style:italic;font-size:17px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,250,235,.5);white-space:nowrap}
+.shuffle:hover{background:rgba(255,250,235,.95)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(4px,.8vw,10px)}
+.tile{position:relative;aspect-ratio:1;overflow:hidden;border-radius:3px;box-shadow:0 1px 0 rgba(255,255,255,.4) inset, 0 6px 18px -10px rgba(60,30,10,.6);background:var(--paper2)}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1), filter .3s}
+.tile:hover img{transform:scale(1.05);filter:brightness(.82)}
+.tile .ov{position:absolute;inset:auto 0 0 0;padding:10px 12px;display:flex;gap:14px;justify-content:center;color:#fff;font-family:var(--display);font-size:18px;opacity:0;transform:translateY(8px);transition:.25s;background:linear-gradient(transparent, rgba(30,15,5,.7))}
+.tile:hover .ov{opacity:1;transform:none}
+.tile .ov span{display:flex;align-items:center;gap:6px}
+.tile .ov svg{width:20px;height:20px}
+
+/* ---------- post view ---------- */
+.post{width:fit-content;max-width:100%;margin:0 auto;display:grid;grid-template-columns:auto minmax(340px,480px);gap:0;
+  background:var(--paper3);border:1px solid var(--line);border-radius:4px;box-shadow:0 30px 60px -30px rgba(60,30,10,.55);overflow:hidden;
+  height:calc(100vh - var(--bar) - 60px);max-height:820px}
+.post .pic{background:#1b140e;display:grid;place-items:center;overflow:hidden;height:100%;aspect-ratio:1}
+.post .pic img{width:100%;height:100%;object-fit:contain;display:block}
+.panel{display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--line)}
+.phead{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.who{display:flex;flex-direction:column;line-height:1.15}
+.who .h{font-weight:600;font-size:18px}
+.who .h:hover{color:var(--red)}
+.who .s{font-style:italic;color:var(--ink3);font-size:15px}
+.ver{display:inline-block;width:15px;height:15px;vertical-align:-2px;margin-left:4px}
+.scroll{overflow:auto;flex:1;padding:16px 18px 8px;scrollbar-width:thin}
+.cap{font-size:19px;line-height:1.45;margin-bottom:14px}
+.cap .h{font-weight:600;margin-right:6px}
+.tags{color:var(--red2)}
+.mention{color:var(--red);font-weight:600}
+.mention:hover{text-decoration:underline}
+.divider{display:flex;align-items:center;gap:10px;color:var(--ink3);font-family:var(--display);font-style:italic;font-size:15px;margin:6px 0 12px}
+.divider:before,.divider:after{content:"";flex:1;height:1px;background:var(--line)}
+.c{display:grid;grid-template-columns:30px 36px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px dashed rgba(60,40,20,.15)}
+.c .mark svg{width:30px;height:30px;margin-top:4px}
+.c .body .h{font-family:var(--serif);font-weight:600;font-size:16px}
+.c .body .h:hover{color:var(--red)}
+.c .body .x{font-family:var(--hand);font-size:clamp(22px,1.9vw,25px);line-height:1.15;color:#2a1a10}
+.c.dagger .body .x{color:#3a160f}
+.c.dead{opacity:.72}
+.c.dead .h:after{content:" ✝";color:var(--ink3)}
+.c.dead .x{font-style:normal}
+.c.jump{position:relative}
+.stats{display:flex;align-items:center;gap:18px;padding:12px 18px;border-top:1px solid var(--line);font-family:var(--display);font-size:18px}
+.stats span{display:flex;align-items:center;gap:7px}
+.stats svg{width:26px;height:26px}
+.stats .yr{margin-left:auto;font-style:italic;color:var(--ink3);font-size:15px}
+.closed-note{font-family:var(--display);font-style:italic;color:var(--ink2);text-align:center;padding:30px 10px;font-size:20px}
+
+@media (max-width:860px), (max-aspect-ratio:1/1){
+  .post{grid-template-columns:1fr;height:auto;max-height:none;width:auto}
+  .post .pic{aspect-ratio:1;height:auto}
+  .panel{border-left:0;border-top:1px solid var(--line)}
+  .scroll{overflow:visible}
+}
+
+/* ---------- avatar ---------- */
+.av{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;color:#f6ecd6;font-family:var(--display);font-size:20px;
+  box-shadow:0 0 0 2px var(--paper3), 0 0 0 3.5px var(--av,#555), 0 3px 6px rgba(0,0,0,.25);background:radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--av) 70%, #fff), var(--av) 60%, color-mix(in srgb, var(--av) 70%, #000))}
+.av.sm{width:34px;height:34px;font-size:16px}
+.av.lg{width:clamp(96px,14vw,150px);height:clamp(96px,14vw,150px);font-size:clamp(44px,6vw,68px);box-shadow:0 0 0 4px var(--paper3), 0 0 0 7px var(--av), 0 12px 30px -10px rgba(0,0,0,.5)}
+
+/* ---------- profile ---------- */
+.profile{max-width:1000px;margin:0 auto}
+.phero{display:flex;gap:clamp(18px,4vw,48px);align-items:center;padding:10px 0 24px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.pinfo h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,4vw,44px);line-height:1}
+.pinfo .handle{color:var(--red);font-weight:600;font-size:18px;margin:6px 0 2px}
+.pinfo .role{font-style:italic;color:var(--ink2);font-size:17px}
+.pinfo .bio{font-size:19px;margin:10px 0 12px;max-width:560px}
+.pstats{display:flex;gap:26px;font-size:17px}
+.pstats b{font-family:var(--display);font-weight:400;font-size:22px;display:block}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(4px,.8vw,10px)}
+.pgrid .tile .yr{position:absolute;top:8px;left:8px;background:rgba(246,236,214,.9);font-family:var(--display);font-style:italic;font-size:14px;padding:2px 8px;border-radius:999px}
+.banner{margin:0 0 22px;padding:14px 18px;border:1px solid var(--red);color:var(--red2);background:rgba(168,22,42,.06);font-family:var(--display);font-style:italic;font-size:19px;text-align:center;border-radius:3px}
+.archive h3{font-family:var(--display);font-weight:400;font-size:22px;margin:0 0 12px}
+.trace{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:center;padding:10px 0;border-bottom:1px dashed rgba(60,40,20,.15)}
+.trace img{width:72px;height:72px;object-fit:cover;border-radius:3px}
+.trace .x{font-family:var(--hand);font-size:24px;line-height:1.1}
+.trace .on{font-style:italic;color:var(--ink3);font-size:15px}
+.trace:hover .x{color:var(--red2)}
+.empty{font-style:italic;color:var(--ink3)}
+
+/* flying image for zoom transition */
+.fly{position:fixed;z-index:50;object-fit:cover;border-radius:3px;pointer-events:none;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+
+.foot{text-align:center;font-family:var(--display);font-style:italic;color:var(--ink3);font-size:14px;margin-top:28px}
+</style>
+</head>
+<body>
+<header class="bar">
+  <button class="ibtn back" id="back" aria-label="Zurück">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <a class="logo" href="#/"><span class="at">@</span>familia.cuccina</a>
+  <span class="tag">Venedig · Anno Domini 1571</span>
+  <span class="spacer"></span>
+  <a class="ibtn" href="#/" aria-label="Startseite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>
+  </a>
+</header>
+<main id="app"></main>
+
+<!-- icon sprites -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <radialGradient id="wax" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#e0485a"/><stop offset=".55" stop-color="#a8162a"/><stop offset="1" stop-color="#5e0a15"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f0e6"/><stop offset=".5" stop-color="#9aa0a6"/><stop offset="1" stop-color="#4a4f55"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-seal" viewBox="0 0 32 32">
+    <path fill="url(#wax)" d="M16 1.8c2 .9 3.1-.6 5 .6s1.5 3 3.3 4.1 3.6.4 4.3 2.6-1 3.2-.5 5.3 2.3 2.8 1.7 4.9-2.7 2-3.3 4-0 3.5-2 4.6-3.3-.6-5.3.3S16.9 31.4 14.8 31s-2.5-2.3-4.5-3-3.7.6-5-1.2.1-3.4-.9-5.3S1.1 19.8 1 17.6s2.2-2.6 2.6-4.7S2.5 9.3 3.9 7.6s3.3-.8 5-2.1S10.1 2.2 12.2 1.5s1.8 1.2 3.8.3z"/>
+    <circle cx="16" cy="16.3" r="9.2" fill="none" stroke="#5e0a15" stroke-width="1.2" opacity=".75"/>
+    <text x="16" y="21.2" text-anchor="middle" font-family="IM Fell English, Georgia, serif" font-size="14" fill="#5e0a15" opacity=".85">C</text>
+    <path d="M9.5 9.5c1.6-1.8 3.8-2.6 5.6-2.6" stroke="#ffb3bd" stroke-width="1.2" fill="none" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="i-dagger" viewBox="0 0 32 32">
+    <g transform="rotate(45 16 16)">
+      <path d="M16 .8 L18.4 18 L16 20 L13.6 18 Z" fill="url(#steel)" stroke="#2b1d12" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M16 3 L16 17.6" stroke="#2b1d12" stroke-width=".5" opacity=".6"/>
+      <path d="M8.6 19.4 Q16 16.8 23.4 19.4 Q16 22 8.6 19.4 Z" fill="#a8843a" stroke="#2b1d12" stroke-width="1"/>
+      <rect x="14.2" y="20.6" width="3.6" height="7" rx="1.4" fill="#7c0f1e" stroke="#2b1d12" stroke-width=".9"/>
+      <path d="M14.7 22.4h2.6M14.7 24.2h2.6M14.7 26h2.6" stroke="#a8843a" stroke-width=".5"/>
+      <circle cx="16" cy="29.2" r="1.9" fill="#a8843a" stroke="#2b1d12" stroke-width=".8"/>
+    </g>
+  </symbol>
+  <symbol id="i-ver" viewBox="0 0 16 16">
+    <path fill="#a8843a" d="M8 .6l1.6 1.3 2-.3.8 1.9 1.9.8-.3 2L15.4 8l-1.4 1.7.3 2-1.9.8-.8 1.9-2-.3L8 15.4l-1.6-1.3-2 .3-.8-1.9-1.9-.8.3-2L.6 8l1.4-1.7-.3-2 1.9-.8.8-1.9 2 .3z"/>
+    <path d="M5 8.2l2 2 4-4.2" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const P = window.PROFILES, POSTS = window.POSTS;
+  const byId = Object.fromEntries(POSTS.map(p => [p.id, p]));
+  const order = window.FEED_ORDER;
+  const app = document.getElementById('app');
+  const backBtn = document.getElementById('back');
+  let gridIds = null, lastRect = null, lastImg = null;
+
+  const ico = (id, cls='') => `<svg class="${cls}"><use href="#i-${id}"/></svg>`;
+  const fmt = n => n.toLocaleString('de-DE');
+  const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const initials = u => (P[u]?.name || u).replace(/^Sant'Uffizio/,'S U').split(/\s+/).filter(w=>/^[A-ZÄÖÜ]/.test(w)).slice(0,2).map(w=>w[0]).join('') || u[0].toUpperCase();
+  const av = (u, size='') => `<a href="#/u/${u}" class="av ${size}" style="--av:${P[u]?.color||'#555'}">${initials(u)}</a>`;
+  const handle = u => `<a class="h" href="#/u/${u}">${u}</a>${P[u]?.verified ? ico('ver','ver') : ''}`;
+  const rich = s => esc(s)
+    .replace(/@([a-z0-9_.]+[a-z0-9_])/g, (m,u) => P[u] ? `<a class="mention" href="#/u/${u}">@${u}</a>` : m)
+    .replace(/(#[\wäöüß]+)/gi, '<span class="tags">$1</span>');
+
+  function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+  function newGrid(){
+    const rest = shuffle(POSTS.map(p=>p.id).filter(id=>id!==window.GRID_ANCHOR)).slice(0,8);
+    const ids = rest; ids.splice(Math.floor(Math.random()*9), 0, window.GRID_ANCHOR);
+    return ids;
+  }
+
+  function tile(p, extra=''){
+    return `<a class="tile" href="#/p/${p.id}" data-id="${p.id}">
+      <img src="${p.img}" alt="Zeichnung zum Beitrag von @${p.user}: ${esc(p.caption.slice(0,80))}" loading="lazy">
+      ${extra}
+      <div class="ov"><span>${ico('seal')}${fmt(p.seals)}</span><span>${ico('dagger')}${fmt(p.daggers)}</span></div>
+    </a>`;
+  }
+
+  function viewGrid(){
+    if (!gridIds) gridIds = newGrid();
+    app.innerHTML = `<section class="explore view">
+      <div class="explore-head">
+        <div><h1>Entdecken</h1><p>Was Venedig heute teilt ... Anno Domini 1571</p></div>
+        <button class="shuffle" id="shuf">neu mischen</button>
+      </div>
+      <div class="grid">${gridIds.map(id=>tile(byId[id])).join('')}</div>
+      <p class="foot">Prototyp · Projektarbeit26 · Gruppe 08 · Figuren und Hintergründe aus Veroneses „Madonna der Familie Cuccina“, Geschichten frei erfunden</p>
+    </section>`;
+    document.getElementById('shuf').onclick = () => { gridIds = newGrid(); viewGrid(); };
+  }
+
+  function comment(c){
+    return `<div class="c ${c.t}${c.dead?' dead':''}${c.jump?' jump':''}">
+      <div class="mark" title="${c.t==='seal'?'Siegel (Zustimmung)':'Stilett (Ablehnung)'}">${ico(c.t)}</div>
+      ${av(c.u,'sm')}
+      <div class="body">${handle(c.u)}<div class="x">${rich(c.x)}</div></div>
+    </div>`;
+  }
+
+  function viewPost(id){
+    const p = byId[id]; if(!p) return viewGrid();
+    const u = P[p.user];
+    app.innerHTML = `<article class="post view">
+      <div class="pic"><img id="pimg" src="${p.img}" alt="Zeichnung: ${esc(p.caption.slice(0,90))}"></div>
+      <div class="panel">
+        <div class="phead">${av(p.user)}<div class="who">${handle(p.user)}<span class="s">${esc(p.place)} · ${esc(p.year)}</span></div></div>
+        <div class="scroll">
+          <p class="cap"><a class="h" href="#/u/${p.user}">${p.user}</a>${rich(p.caption)}</p>
+          ${p.comments.length ? `<div class="divider">${p.comments.length} Kommentare</div>${p.comments.map(comment).join('')}` : `<div class="closed-note">Keine Kommentare.<br>Die Geschichte ist zu Ende.</div>`}
+        </div>
+        <div class="stats">
+          <span title="Siegel">${ico('seal')}${fmt(p.seals)}</span>
+          <span title="Stilette">${ico('dagger')}${fmt(p.daggers)}</span>
+          <span class="yr">${esc(p.year)}</span>
+        </div>
+      </div>
+    </article>`;
+    // zoom-in transition from the clicked tile
+    if (lastRect && lastImg === p.img) {
+      const target = document.getElementById('pimg');
+      const fly = document.createElement('img'); fly.src = p.img; fly.className='fly';
+      Object.assign(fly.style,{left:lastRect.left+'px',top:lastRect.top+'px',width:lastRect.width+'px',height:lastRect.height+'px'});
+      document.body.appendChild(fly);
+      target.style.opacity = 0;
+      requestAnimationFrame(()=>{
+        const r = target.getBoundingClientRect();
+        const s = Math.min(r.width, r.height);
+        const to = {left:(r.left+(r.width-s)/2)+'px', top:(r.top+(r.height-s)/2)+'px', width:s+'px', height:s+'px'};
+        fly.animate([{left:fly.style.left,top:fly.style.top,width:fly.style.width,height:fly.style.height}, to],{duration:520,easing:'cubic-bezier(.2,.75,.2,1)',fill:'forwards'})
+          .finished.then(()=>{ target.style.opacity=1; fly.remove(); });
+      });
+    }
+    lastRect = null; lastImg = null;
+  }
+
+  function viewProfile(u){
+    const pr = P[u]; if(!pr) return viewGrid();
+    const own = order.map(id=>byId[id]).filter(p=>p.user===u);
+    const seals = own.reduce((a,p)=>a+p.seals,0);
+    let body;
+    if (pr.archive) {
+      const traces = POSTS.flatMap(p => p.comments.filter(c=>c.u===u).map(c=>({p,c})));
+      body = `<div class="archive"><h3>Archiv-Profil · nur Spuren in fremden Beiträgen</h3>
+        ${traces.map(({p,c})=>`<a class="trace" href="#/p/${p.id}"><img src="${p.img}" alt=""><div><div class="x">${c.t==='seal'?'':'' }${esc(c.x)}</div><div class="on">bei @${p.user} · ${esc(p.year)}</div></div></a>`).join('') || '<p class="empty">Keine Spuren erhalten.</p>'}
+      </div>`;
+    } else {
+      body = `<div class="pgrid">${own.map(p=>tile(p, `<span class="yr">${esc(p.year)}</span>`)).join('')}</div>`;
+    }
+    app.innerHTML = `<section class="profile view">
+      <div class="phero">
+        <div class="av lg" style="--av:${pr.color}">${initials(u)}</div>
+        <div class="pinfo">
+          <h2>${esc(pr.name)}${pr.verified? ' '+ico('ver','ver'):''}</h2>
+          <div class="handle">@${u}</div>
+          <div class="role">${esc(pr.role)} · ${esc(pr.years)}</div>
+          <p class="bio">${rich(pr.bio)}</p>
+          <div class="pstats"><span><b>${pr.archive?0:own.length}</b>Beiträge</span><span><b>${pr.followers}</b>Gefolge</span><span><b>${fmt(seals)}</b>Siegel</span></div>
+        </div>
+      </div>
+      ${pr.closed ? `<div class="banner">Dieses Konto wurde 1748 stillgelegt. Die Familie Cuccina ist ausgestorben.</div>` : ''}
+      ${body}
+    </section>`;
+  }
+
+  function route(){
+    const h = location.hash.replace(/^#\/?/,'');
+    const [kind, arg] = h.split('/');
+    backBtn.classList.toggle('on', !!kind);
+    window.scrollTo(0,0);
+    if (kind==='p') viewPost(arg);
+    else if (kind==='u') viewProfile(arg);
+    else viewGrid();
+  }
+
+  // remember tile position for the zoom transition
+  document.addEventListener('click', e => {
+    const t = e.target.closest('.tile');
+    if (t) { const img = t.querySelector('img'); lastRect = img.getBoundingClientRect(); lastImg = byId[t.dataset.id].img; }
+  }, true);
+  backBtn.onclick = () => history.length > 1 ? history.back() : (location.hash = '#/');
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>
