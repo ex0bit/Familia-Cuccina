@@ -4,7 +4,16 @@ Klickbarer Prototyp (Variante 2: Web-App per QR-Code) für die Projektarbeit26, 
 
 - `index.html` – App (Explore-Grid → Post → @Profil → …), responsiv für Desktop, Tablet und Smartphone
 - `data.js` – alle Profile, Posts und Kommentare (🔴 Siegel = Zustimmung, Stilett = Ablehnung, ✝ = aus dem Jenseits)
-- `img/` – 13 Post-Zeichnungen
+- `img/` – 13 Post-Zeichnungen und `painting_veronese-cuccina.jpg` (das Gemälde, gemeinfrei)
+
+## Wahr oder erfunden?
+- **Goldrahmen** = historisch belegt, **Silberrahmen** = frei nach der Geschichte, **ohne Rahmen** = frei erfunden (`truth` in `data.js`)
+- Unter gerahmten Posts hängt ein Cartellino („📜 Historisch belegt“). Antippen öffnet zwei Sätze Hintergrund mit Quelle (`story`, `source`).
+
+## Münze und Gemälde
+- Das runde Profilbild dreht sich alle 5 Sekunden wie eine Münze. Auf der Rückseite: das Gesicht der Person im Gemälde.
+- Antippen öffnet `#/bild/<profil>`: das echte Gemälde, die Person im Spotlight, alles andere abgedunkelt. Andere Figuren sind antippbar.
+- Wer nicht im Bild ist, bekommt einen Spruch („Nicht im Bild. Natürlich nicht.“). Figuren und Sprüche stehen in `window.PAINTING` in `data.js`.
 
 ## Lokal ansehen
 Im Ordner `prototype/`: `python3 -m http.server` und dann http://localhost:8000 öffnen.

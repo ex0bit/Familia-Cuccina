@@ -162,6 +162,77 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .handy img{width:96px;height:96px;border-radius:4px}
 @media (max-width:1180px), (pointer:coarse){.handy{display:none}}
 .foot{text-align:center;font-family:var(--display);font-style:italic;color:var(--ink3);font-size:14px;margin-top:28px}
+/* ---------- Wahrheits-Rahmen ---------- */
+.t-gold,.f-gold,.lg-gold{--fr:linear-gradient(135deg,#7a5a22,#f0d27a 22%,#9a7430 45%,#e2bf62 70%,#6a4a1a)}
+.t-silver,.f-silver,.lg-silver{--fr:linear-gradient(135deg,#5f656b,#f2f4f6 22%,#8c9298 45%,#dde1e4 70%,#4f555b)}
+.tile.t-gold:after,.tile.t-silver:after,.pic.f-gold:after,.pic.f-silver:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+  border:5px solid transparent;border-image:var(--fr) 1;box-shadow:inset 0 0 0 1px rgba(40,25,5,.45), inset 0 0 12px rgba(0,0,0,.35)}
+.post .pic{position:relative}
+.pic.f-gold:after,.pic.f-silver:after{border-width:10px}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:10px;font-family:var(--display);font-style:italic;color:var(--ink2);font-size:15px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:16px;height:16px;border-radius:2px;background:var(--fr,transparent);box-shadow:inset 0 0 0 1px rgba(40,25,5,.35)}
+.legend .lg-none i{box-shadow:inset 0 0 0 1px var(--line)}
+
+/* ---------- Cartellino + Hintergrund ---------- */
+.cartel{position:absolute;left:50%;bottom:24px;z-index:3;transform:translateX(-50%) rotate(-1.5deg);display:flex;align-items:center;gap:8px;
+  padding:6px 15px 7px 11px;font-family:var(--display);font-style:italic;font-size:17px;color:var(--ink);white-space:nowrap;
+  background:var(--paper3);background-image:radial-gradient(ellipse at 30% 30%,#fffaf0,transparent 70%);border:1px solid rgba(90,60,25,.35);border-radius:2px;
+  box-shadow:0 8px 16px -8px rgba(0,0,0,.7);transition:transform .2s}
+.cartel:hover,.cartel[aria-expanded="true"]{transform:translateX(-50%) rotate(0) translateY(-2px)}
+.cartel i{width:11px;height:11px;border-radius:50%;background:var(--fr);box-shadow:0 0 0 1px rgba(40,25,5,.4)}
+.story{position:absolute;left:50%;bottom:72px;z-index:4;width:min(380px,86%);transform:translate(-50%,6px);opacity:0;visibility:hidden;
+  transition:opacity .25s, transform .25s, visibility .25s;background:var(--paper);background-image:radial-gradient(ellipse at 20% 10%,rgba(255,250,235,.8),transparent 60%);
+  color:var(--ink);padding:14px 18px 13px;border-radius:3px;border:1px solid rgba(90,60,25,.3);box-shadow:0 18px 40px -14px rgba(0,0,0,.8);font-size:17.5px;line-height:1.4;text-align:left}
+.story.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.story:after{content:"";position:absolute;left:50%;bottom:-8px;width:14px;height:14px;background:var(--paper);border:solid rgba(90,60,25,.3);border-width:0 1px 1px 0;transform:translateX(-50%) rotate(45deg)}
+.story h4{font-family:var(--display);font-weight:400;font-size:19px;color:var(--red2);margin-bottom:4px}
+.story .src{font-style:italic;color:var(--ink3);font-size:14px;margin-top:8px;line-height:1.25}
+
+/* ---------- Münz-Avatar ---------- */
+.coin{position:relative;flex:none;display:block;width:clamp(96px,14vw,150px);aspect-ratio:1;perspective:700px;border-radius:50%;transition:transform .2s}
+.coin:hover{transform:translateY(-3px) scale(1.03)}
+.coin:focus-visible{outline:3px solid var(--red);outline-offset:8px}
+.coin .spin{position:absolute;inset:0}
+.coin .face{position:absolute;inset:0;animation:5s ease-in-out infinite}
+.coin .av.lg{width:100%;height:100%;animation-name:coinF}
+.coin .rev{border-radius:50%;background-color:#1d1611;background-repeat:no-repeat;transform:perspective(600px) rotateY(-90deg);animation-name:coinB;
+  box-shadow:0 0 0 4px var(--paper3), 0 0 0 7px var(--gold), 0 12px 30px -10px rgba(0,0,0,.5)}
+.coin .rev.seal{display:grid;place-items:center;background:var(--paper2)}
+.coin .rev.seal svg{width:62%;height:62%}
+/* Münzwurf: Vorderseite kippt weg, Rückseite (Gesicht im Gemälde) kommt, dann wieder vorne */
+@keyframes coinF{0%,74%{transform:perspective(600px) rotateY(0deg)}80%,93.9%{transform:perspective(600px) rotateY(90deg)}94%{transform:perspective(600px) rotateY(-90deg)}100%{transform:perspective(600px) rotateY(0deg)}}
+@keyframes coinB{0%,80%{transform:perspective(600px) rotateY(-90deg)}84%,90%{transform:perspective(600px) rotateY(0deg)}94%,100%{transform:perspective(600px) rotateY(90deg)}}
+@media (prefers-reduced-motion:reduce){.coin .face{animation:none}}
+
+/* ---------- Gemälde mit Spotlight ---------- */
+.paintv{position:fixed;inset:var(--bar) 0 0 0;z-index:5;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(12px,3vw,40px) 0;overflow-y:auto;
+  background:#1d1611;background-image:radial-gradient(ellipse at 50% 40%,#3a2a1c 0%,#1d1611 70%)}
+.pscroll{overflow-x:auto;overflow-y:hidden;padding:4px clamp(12px,3vw,40px) 10px;scrollbar-width:thin;scrollbar-color:#6a4a1a transparent}
+.pframe{margin:0 auto;padding:clamp(8px,1.2vw,18px);width:max(100%, calc(46vh * 2.546));max-width:calc((100vh - var(--bar) - 150px) * 2.546 + 36px);
+  background:linear-gradient(135deg,#8a6a2e,#d9b45e 30%,#7a5a22 55%,#c9a24e 80%,#6a4a1a);border-radius:2px;
+  box-shadow:0 0 0 2px #2b1d12, 0 40px 80px -30px rgba(0,0,0,.9), inset 0 0 0 2px rgba(255,230,160,.35);transition:box-shadow .8s}
+.pframe.glow{box-shadow:0 0 0 2px #2b1d12, 0 0 70px 12px rgba(240,200,110,.45), inset 0 0 0 2px rgba(255,230,160,.35)}
+.paint{position:relative;line-height:0}
+.paint img{display:block;width:100%;height:auto}
+.paint .dim{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.shade{transition:opacity .9s ease}
+#hole{transition:cx .8s cubic-bezier(.2,.7,.2,1), cy .8s cubic-bezier(.2,.7,.2,1), rx .8s cubic-bezier(.2,.7,.2,1), ry .8s cubic-bezier(.2,.7,.2,1)}
+.hot{position:absolute;border-radius:50%;padding:0}
+@media (hover:hover){.hot:hover{outline:2px dashed rgba(246,236,214,.7);outline-offset:-2px}}
+.hot:focus-visible{outline:2px solid #f6ecd6;outline-offset:-2px}
+.ptag{position:absolute;z-index:4;transform:translate(-50%,-104%);max-width:min(340px,80%);padding:8px 15px 9px;border-radius:3px;text-align:center;line-height:1.2;
+  background:var(--paper3);color:var(--ink);font-family:var(--display);box-shadow:0 12px 26px -10px rgba(0,0,0,.85);opacity:0;transition:opacity .45s, left .8s cubic-bezier(.2,.7,.2,1), top .8s cubic-bezier(.2,.7,.2,1)}
+.ptag.on{opacity:1}
+.ptag.below{transform:translate(-50%,12%)}
+.ptag.center{left:50% !important;top:50% !important;transform:translate(-50%,-50%);padding:18px 28px 20px}
+.ptag b{display:block;font-weight:400;font-size:clamp(17px,1.6vw,22px)}
+.ptag .note{display:block;font-style:italic;font-size:clamp(18px,1.8vw,26px)}
+.ptag.center .note{font-size:clamp(24px,3vw,40px)}
+.ptag small{display:block;margin-top:3px;font-family:var(--serif);font-size:15px;color:var(--ink3);font-style:italic}
+.ptag a{display:inline-block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--red);font-weight:600}
+.pcap{text-align:center;color:#cbb894;font-style:italic;font-size:15px;line-height:1.4;padding:0 16px}
+.pcap b{font-style:normal;font-weight:400;color:#f6ecd6;font-family:var(--display);font-size:18px}
 </style>
 </head>
 <body>
@@ -219,6 +290,8 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
   const app = document.getElementById('app');
   const backBtn = document.getElementById('back');
   let gridIds = null, lastRect = null, lastImg = null;
+  const PT = window.PAINTING;
+  const TRUTH = { gold: 'Historisch belegt', silver: 'Frei nach der Geschichte' };
 
   const ico = (id, cls='') => `<svg class="${cls}"><use href="#i-${id}"/></svg>`;
   const fmt = n => n.toLocaleString('de-DE');
@@ -238,7 +311,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
   }
 
   function tile(p, extra=''){
-    return `<a class="tile" href="#/p/${p.id}" data-id="${p.id}">
+    return `<a class="tile${p.truth?' t-'+p.truth:''}" href="#/p/${p.id}" data-id="${p.id}">
       <img src="${p.img}" alt="Zeichnung zum Beitrag von @${p.user}: ${esc(p.caption.slice(0,80))}" loading="lazy">
       ${extra}
       <div class="ov"><span>${ico('seal')}${fmt(p.seals)}</span><span>${ico('dagger')}${fmt(p.daggers)}</span></div>
@@ -254,7 +327,8 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
       </div>
       <div class="grid">${gridIds.map(id=>tile(byId[id])).join('')}</div>
       <a class="handy" href="qr/qr_card_A6.png" target="_blank" rel="noopener"><img src="qr/qr_familia-cuccina.png" alt="QR-Code zur Web-App"><span>Willst du mitlesen? Scanne den Code und lies auf dem Handy weiter.</span></a>
-      <p class="foot">Prototyp · Projektarbeit26 · Gruppe 08 · Figuren und Hintergründe aus Veroneses „Madonna der Familie Cuccina“, Geschichten frei erfunden</p>
+      <p class="legend"><span class="lg-gold"><i></i>Goldrahmen: historisch belegt</span><span class="lg-silver"><i></i>Silberrahmen: frei nach der Geschichte</span><span class="lg-none"><i></i>ohne Rahmen: frei erfunden</span></p>
+      <p class="foot">Prototyp · Projektarbeit26 · Gruppe 08 · Figuren und Hintergründe aus Veroneses „Madonna der Familie Cuccina“</p>
     </section>`;
     document.getElementById('shuf').onclick = () => { gridIds = newGrid(); viewGrid(); };
   }
@@ -271,7 +345,10 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     const p = byId[id]; if(!p) return viewGrid();
     const u = P[p.user];
     app.innerHTML = `<article class="post view">
-      <div class="pic"><img id="pimg" src="${p.img}" alt="Zeichnung: ${esc(p.caption.slice(0,90))}"></div>
+      <div class="pic${p.truth?' f-'+p.truth:''}"><img id="pimg" src="${p.img}" alt="Zeichnung: ${esc(p.caption.slice(0,90))}">
+        ${p.truth ? `<div class="story" id="story" role="dialog" aria-label="Hintergrund"><h4>${TRUTH[p.truth]}</h4><p>${esc(p.story)}</p><p class="src">Quelle: ${esc(p.source)}</p></div>
+        <button class="cartel" id="cartel" aria-expanded="false" aria-controls="story"><i></i>📜 ${TRUTH[p.truth]}</button>` : ''}
+      </div>
       <div class="panel">
         <div class="phead">${av(p.user)}<div class="who">${handle(p.user)}<span class="s">${esc(p.place)} · ${esc(p.year)}</span></div></div>
         <div class="scroll">
@@ -301,6 +378,94 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
       });
     }
     lastRect = null; lastImg = null;
+    const cartel = document.getElementById('cartel');
+    if (cartel) cartel.onclick = e => { e.stopPropagation(); toggleStory(); };
+  }
+  function toggleStory(force){
+    const st = document.getElementById('story'), c = document.getElementById('cartel');
+    if (!st) return false;
+    const on = force ?? !st.classList.contains('on');
+    if (!on && !st.classList.contains('on')) return false;
+    st.classList.toggle('on', on); c.setAttribute('aria-expanded', on);
+    return true;
+  }
+  document.addEventListener('click', e => { if (!e.target.closest('.story')) toggleStory(false); });
+
+  function coin(u, pr){
+    const pm = PT.profiles[u] || {}, f = PT.figures[pm.fig];
+    let st = '', cls = '';
+    if (pm.fig === 'all') st = `background-image:url(${PT.img});background-size:cover;background-position:50% 50%`;
+    else if (f && f.head) {
+      const sx = PT.w/150, sy = PT.h/150;
+      const px = (f.head[0]/100*sx - .5)/(sx-1)*100, py = (f.head[1]/100*sy - .5)/(sy-1)*100;
+      st = `background-image:url(${PT.img});background-size:${(sx*100).toFixed(1)}% auto;background-position:${px.toFixed(2)}% ${py.toFixed(2)}%`;
+    } else if (f) {
+      const r = PT.w/PT.h, px = (f.cx/100*r - .5)/(r-1)*100;
+      st = `background-image:url(${PT.img});background-size:auto 100%;background-position:${px.toFixed(2)}% 50%`;
+    } else cls = 'seal';
+    return `<a class="coin" href="#/bild/${u}" title="Im Gemälde suchen" aria-label="${esc(pr.name)} im Gemälde suchen">
+      <span class="spin"><span class="face av lg" style="--av:${pr.color}">${initials(u)}</span><span class="face rev ${cls}" style="${st}">${cls ? ico('seal') : ''}</span></span></a>`;
+  }
+
+  // ---------- Das Gemälde mit Spotlight ----------
+  function viewPainting(u){
+    const F = PT.figures, m = PT.profiles[u] || {}, pr = P[u];
+    const hots = Object.entries(F).filter(([k,f]) => f.hot !== false).sort((a,b) => b[1].rx*b[1].ry - a[1].rx*a[1].ry);
+    const W = PT.w, H = PT.h;
+    app.innerHTML = `<section class="paintv view">
+      <div class="pscroll" id="pscroll"><div class="pframe" id="pframe"><div class="paint" id="paint">
+        <img src="${PT.img}" width="${W}" height="${H}" alt="Paolo Veronese: Die Madonna der Familie Cuccina, um 1571">
+        <svg class="dim" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+          <defs><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+          <mask id="spot" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/><ellipse id="hole" fill="#000" filter="url(#soft)"/></mask></defs>
+          <rect id="shade" class="shade" width="${W}" height="${H}" fill="rgb(14,9,5)" fill-opacity=".8" mask="url(#spot)" opacity="0"/>
+        </svg>
+        ${hots.map(([k,f]) => `<button class="hot" data-k="${k}" title="${esc(f.name)}" aria-label="${esc(f.name)}" style="left:${f.cx-f.rx}%;top:${f.cy-f.ry}%;width:${2*f.rx}%;height:${2*f.ry}%"></button>`).join('')}
+        <div class="ptag" id="ptag" aria-live="polite"></div>
+      </div></div></div>
+      <p class="pcap"><b>Paolo Veronese · Die Madonna der Familie Cuccina</b>, um 1571<br>Gemäldegalerie Alte Meister, Dresden · Tippe auf eine Figur.</p>
+    </section>`;
+    const hole = document.getElementById('hole');
+    const setE = (cx,cy,rx,ry) => { [['cx',cx],['cy',cy],['rx',rx],['ry',ry]].forEach(([a,v]) => { hole.setAttribute(a, v); hole.style[a] = v+'px'; }); };
+    const fig = m.fig && m.fig !== 'all' ? F[m.fig] : null;
+    // Start: Spotlight weit offen, dann zieht er sich auf die Person zusammen
+    setE(fig ? fig.cx*W/100 : W/2, fig ? fig.cy*H/100 : H/2, W, W);
+    const who = pr ? `<small>@${u}</small>` : '';
+    const first = m.fig === 'all' ? { all: true, html: `<span class="note">${esc(m.note)}</span>${who}` }
+      : fig ? { f: fig, html: m.note ? `<span class="note">${esc(m.note)}</span><small>${esc(fig.name)}</small>` : `<b>${esc(fig.name)}</b>${who}` }
+      : m.note ? { html: `<span class="note">${esc(m.note)}</span>${who}` }
+      : { all: true, html: `<b>Die Madonna der Familie Cuccina</b><small>Paolo Veronese, um 1571</small>` };
+    setTimeout(() => spot(first), 350);
+    document.getElementById('paint').addEventListener('click', e => {
+      const b = e.target.closest('.hot'); if (!b) return;
+      const f = F[b.dataset.k];
+      if (f.u) { location.hash = '#/u/' + f.u; return; }
+      spot({ f, html: `<b>${esc(f.name)}</b>${f.note ? `<small>${esc(f.note)}</small>` : ''}${f.post ? `<a href="#/p/${f.post}">Zum Beitrag ›</a>` : ''}` }, true);
+    });
+
+    function spot(s, smooth){
+      const shade = document.getElementById('shade'), tag = document.getElementById('ptag'), frame = document.getElementById('pframe');
+      if (!shade) return;
+      frame.classList.toggle('glow', !!s.all);
+      shade.style.opacity = s.all ? 0 : 1;
+      if (s.f) setE(s.f.cx*W/100, s.f.cy*H/100, s.f.rx*W/100*1.2, s.f.ry*H/100*1.12);
+      else if (!s.all) setE(W/2, H/2, 0, 0);
+      tag.innerHTML = s.html;
+      tag.classList.remove('center','below');
+      if (s.f) {
+        // kleine Figuren: Schild darüber, große: unten am Körper (Gesichter bleiben frei)
+        tag.style.top = (s.f.ry < 10 ? s.f.cy - s.f.ry : Math.min(s.f.cy + s.f.ry, 96)) + '%';
+        tag.style.left = Math.max(10, Math.min(90, s.f.cx)) + '%';
+      } else tag.classList.add('center');
+      tag.classList.add('on');
+      // auf schmalen Screens zur Figur scrollen
+      const sc = document.getElementById('pscroll'), pa = document.getElementById('paint');
+      if (sc.scrollWidth > sc.clientWidth + 4) {
+        const r = pa.getBoundingClientRect(), sr = sc.getBoundingClientRect();
+        const x = r.left - sr.left + sc.scrollLeft + r.width * ((s.f ? s.f.cx : 50)/100) - sc.clientWidth/2;
+        sc.scrollTo({ left: x, behavior: smooth ? 'smooth' : 'auto' });
+      }
+    }
   }
 
   function viewProfile(u){
@@ -318,7 +483,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     }
     app.innerHTML = `<section class="profile view">
       <div class="phero">
-        <div class="av lg" style="--av:${pr.color}">${initials(u)}</div>
+        ${coin(u, pr)}
         <div class="pinfo">
           <h2>${esc(pr.name)}${pr.verified? ' '+ico('ver','ver'):''}</h2>
           <div class="handle">@${u}</div>
@@ -339,6 +504,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     window.scrollTo(0,0);
     if (kind==='p') viewPost(arg);
     else if (kind==='u') viewProfile(arg);
+    else if (kind==='bild') viewPainting(arg);
     else viewGrid();
   }
 
@@ -349,7 +515,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
   }, true);
   backBtn.onclick = () => history.length > 1 ? history.back() : (location.hash = '#/');
   window.addEventListener('hashchange', route);
-  document.addEventListener('keydown', e => { if (e.key==='Escape' && location.hash.length>2) backBtn.click(); });
+  document.addEventListener('keydown', e => { if (e.key!=='Escape') return; if (toggleStory(false)) return; if (location.hash.length>2) backBtn.click(); });
   route();
 })();
 </script>

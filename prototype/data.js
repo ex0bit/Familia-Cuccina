@@ -1,6 +1,8 @@
 // @familia.cuccina – Inhalte für den Prototyp
 // type: "seal" = Zustimmung (Wachssiegel), "dagger" = Ablehnung (Stilett)
 // dead: true = Kommentar aus dem Jenseits (✝)
+// truth: "gold" = historisch belegt (Goldrahmen), "silver" = frei nach der Geschichte (Silberrahmen), fehlt = erfunden (kein Rahmen)
+// story + source: Hintergrund im Cartellino-Popup (2 Sätze)
 
 window.PROFILES = {
   "familia.cuccina": {
@@ -51,6 +53,8 @@ window.PROFILES = {
 
 window.POSTS = [
   { id: "z1", user: "zuanna.cuccina", img: "img/zuanna_01_new-home.jpg", place: "Canal Grande, Venedig", year: "1560er",
+    truth: "silver", story: "Der Palazzo Cuccina am Canal Grande entstand Mitte des 16. Jahrhunderts nach Plänen von Giangiacomo de' Grigi, heute heißt er Palazzo Papadopoli. Veronese hat ihn mitgemalt: rechts im Hintergrund des Familienbilds.",
+    source: "Informationsblatt Cuccina-Zyklus, Gemäldegalerie Alte Meister Dresden, 2017",
     caption: "Neues Zuhause 🏛️ Endlich fertig, direkt am Canal Grande. #palazzogoals",
     seals: 1204, daggers: 31,
     comments: [
@@ -61,6 +65,8 @@ window.POSTS = [
       { u: "antonio.cuccina", t: "seal", x: "Mein Palazzo, meine Frau, mein Kanal. 😎", jump: true }
     ] },
   { id: "a1", user: "antonio.cuccina", img: "img/antonio_01_shipment.jpg", place: "Rialto, Venedig", year: "1560er",
+    truth: "silver", story: "Zuannas Vater Francesco di Mutti hielt mit seinem Partner Venturino Cornovì dalla Vecchia das Importmonopol für Cochenille, den teuersten roten Farbstoff der Zeit. Genau dieses Rot leuchtet in Zuannas Kleid.",
+    source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018, S. 88",
     caption: "Ladung angekommen 🚢 Cochenille aus Übersee. Wer hat, der hat. #redisthenewgold",
     seals: 987, daggers: 112,
     comments: [
@@ -71,6 +77,8 @@ window.POSTS = [
       { u: "paolo.veronese", t: "seal", x: "Das teuerste Rot der Welt. Ich nehm alles.", jump: true }
     ] },
   { id: "v1", user: "paolo.veronese", img: "img/veronese_01_change-of-plans.jpg", place: "Atelier, Venedig", year: "um 1571",
+    truth: "gold", story: "Infrarot und Röntgenbilder zeigen ein Kind vor Zuannas Rock, das sie ursprünglich umarmte. Veronese übermalte es mit dem Rot des Kleides und rückte auch den Kopf des Glaubens gerade.",
+    source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018, S. 84 · M. Giebe, Bildentwicklung, 2018",
     caption: "Kleine Planänderung beim Cuccina-Auftrag. Manchmal muss ein Kind weichen, damit die Komposition atmet. Keine Sorge, es ist jetzt an einem ... ruhigen Ort. #behindthescenes #übermalt",
     seals: 3580, daggers: 420,
     comments: [
@@ -81,6 +89,8 @@ window.POSTS = [
       { u: "zuanna.cuccina", t: "dagger", x: "Moment ... WELCHES Kind?? 😳", jump: true }
     ] },
   { id: "z3", user: "zuanna.cuccina", img: "img/zuanna_03_family-portrait.jpg", place: "Palazzo Cuccina", year: "um 1571",
+    truth: "gold", story: "Veronese malte das Bild um 1571 für den Portego, die große Halle des Palazzo Cuccina: 167 mal 416 Zentimeter. Rechts kniet die Familie, links thront die Madonna, getrennt durch zwei Säulen.",
+    source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018, S. 83",
     caption: "Unser Familienbild ist fertig 🖼️ Vier Meter Cuccina, gemalt vom Meister persönlich. #veronese #familygoals",
     seals: 2310, daggers: 58,
     comments: [
@@ -91,6 +101,8 @@ window.POSTS = [
       { u: "zuanna.cuccina", t: "dagger", x: "@veronica.franco Was soll das heißen, Digga?!" }
     ] },
   { id: "vf1", user: "veronica.franco", img: "img/veronica_01_poetry-book.jpg", place: "Venedig", year: "1575",
+    truth: "gold", story: "Veronica Franco war Kurtisane und eine der gefeiertsten Dichterinnen Venedigs. 1575 erschienen ihre „Terze rime“, Liebesgedichte im Versmaß Dantes.",
+    source: "Veronica Franco: Terze rime, Venedig 1575",
     caption: "Mein Gedichtband ist raus 📜 Terze rime, frisch aus der Druckerei. #poesie #venezia",
     seals: 4402, daggers: 690,
     comments: [
@@ -111,6 +123,8 @@ window.POSTS = [
       { u: "inquisition_venezia", t: "dagger", x: "Ehebruch? Notiert. 📝", jump: true }
     ] },
   { id: "inq1", user: "inquisition_venezia", img: "img/inquisition_01_summons-1580.jpg", place: "Sant'Uffizio, Venedig", year: "1580",
+    truth: "gold", story: "1580 wurde Veronica Franco vor der Inquisition der Hexerei beschuldigt, angezeigt vom Hauslehrer ihres Sohnes. Sie verteidigte sich selbst.",
+    source: "M. F. Rosenthal: The Honest Courtesan, Chicago 1992",
     caption: "Vorladung. Signora Veronica Franco: Hexerei und unsittliches Leben werden Ihnen zur Last gelegt. Erscheinen Sie vor dem Tribunal. #protokoll",
     seals: 3, daggers: 2580,
     comments: [
@@ -121,6 +135,8 @@ window.POSTS = [
       { u: "veronica.franco", t: "dagger", x: "Ich komme. Und ich gehe auch wieder. 💅", jump: true }
     ] },
   { id: "vf2", user: "veronica.franco", img: "img/veronica_02_acquitted.jpg", place: "Venedig", year: "1580",
+    truth: "gold", story: "Das Verfahren wurde eingestellt und Veronica Franco kam frei. Geholfen haben ihr wohl einflussreiche Freunde.",
+    source: "M. F. Rosenthal: The Honest Courtesan, Chicago 1992",
     caption: "Freigesprochen 💅 Der Stuhl ist leer, die Rose bleibt. #nichtschuldig",
     seals: 6120, daggers: 404,
     comments: [
@@ -131,6 +147,8 @@ window.POSTS = [
       { u: "paolo.veronese", t: "seal", x: "Glückwunsch! Ich hatte 1573 weniger Glück. 🙄", jump: true }
     ] },
   { id: "v3", user: "paolo.veronese", img: "img/veronese_02_last-painting.jpg", place: "Venedig", year: "1588",
+    truth: "gold", story: "Paolo Veronese starb am 19. April 1588 in Venedig. Begraben liegt er in San Sebastiano, der Kirche, die er selbst ausgemalt hatte.",
+    source: "Carlo Ridolfi: Le maraviglie dell'arte, Venedig 1648",
     caption: "Letztes Bild. Pinsel liegen, Kerze ist aus. Danke, Venedig. #1588",
     seals: 18200, daggers: 1,
     comments: [
@@ -141,6 +159,8 @@ window.POSTS = [
       { u: "antonio.maria.cuccina", t: "seal", x: "Keine Sorge, auf eure Bilder passe ich gut auf. 😇", jump: true }
     ] },
   { id: "am1", user: "antonio.maria.cuccina", img: "img/antoniomaria_01_sold.jpg", place: "Palazzo Cuccina", year: "1640er",
+    truth: "gold", story: "Antonio Maria Cuccina verkaufte den Zyklus an den Herzog von Modena, der Überlieferung nach für einen Adelstitel. 1746 kamen die Bilder nach Dresden, wo sie bis heute hängen.",
+    source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018",
     caption: "Endlich adelig ✅ Ein paar alte Bilder gegen einen Titel. Fairer Deal. #upgrade #venduto",
     seals: 14, daggers: 9800,
     comments: [
@@ -151,6 +171,8 @@ window.POSTS = [
       { u: "familia.cuccina", t: "dagger", x: "Dieses Konto wird in Kürze stillgelegt.", jump: true }
     ] },
   { id: "fam1", user: "familia.cuccina", img: "img/familia_01_account-closed.jpg", place: "Venedig", year: "1748",
+    truth: "gold", story: "1748 starb die Familie Cuccina aus, ihr Palazzo ging an die Familie Tiepolo. Heute heißt er Palazzo Papadopoli.",
+    source: "Informationsblatt Cuccina-Zyklus, Gemäldegalerie Alte Meister Dresden, 2017",
     caption: "Dieses Konto wurde 1748 stillgelegt.",
     seals: 0, daggers: 0, comments: [], closed: true },
   // abseits des Pfads
@@ -165,12 +187,14 @@ window.POSTS = [
       { u: "antonio.cuccina", t: "seal", x: "Tut mir leid, dass ich nicht da war ... geschäftlich unterwegs." }
     ] },
   { id: "inq2", user: "inquisition_venezia", img: "img/inquisition_02_record-1573.jpg", place: "Sant'Uffizio, Venedig", year: "1573",
+    truth: "gold", story: "Am 18. Juli 1573 musste Veronese sein „Abendmahl“ vor der Inquisition verteidigen: Narren, Hunde, Betrunkene. Statt zu übermalen, gab er dem Bild einfach einen neuen Titel.",
+    source: "Verhörprotokoll vom 18. Juli 1573, Archivio di Stato, Venedig",
     caption: "Protokoll. Signor Paolo Caliari, genannt Veronese: Ihr „Abendmahl“ zeigt Narren, Hunde und Betrunkene. Erklären Sie sich. #protokoll",
     seals: 2, daggers: 3011,
     comments: [
       { u: "paolo.veronese", t: "dagger", x: "Dann heißt es halt „Gastmahl im Hause des Levi“. Zufrieden?" },
       { u: "veronica.franco", t: "dagger", x: "Lasst den Mann malen. 🙄" },
-      { u: "antonio.cuccina", t: "seal", x: "@paolo.veronese Wir stehen hinter dir, bro." },
+      { u: "antonio.cuccina", t: "seal", x: "@paolo.veronese Wir stehen hinter dir, Digga." },
       { u: "fides.official", t: "dagger", x: "Der Hund bleibt. Ich hab nachgefragt." },
       { u: "zuanna.cuccina", t: "dagger", x: "Ihr schon wieder." }
     ] }
@@ -180,3 +204,53 @@ window.POSTS = [
 window.FEED_ORDER = ["z1","z2","z3","a1","a2","v1","inq2","vf1","inq1","vf2","v3","am1","fam1"];
 // Start-Grid: z1 immer dabei (Einstieg für den Klickpfad), der Rest zufällig
 window.GRID_ANCHOR = "z1";
+
+// Das Gemälde: Figuren in Prozent (cx, cy = Mitte, rx, ry = Radien der Ellipse; head = Kopf für das Münz-Medaillon)
+// u = verlinktes Profil, post = verlinkter Beitrag, hot: false = nicht antippbar
+window.PAINTING = {
+  img: "img/painting_veronese-cuccina.jpg", w: 1920, h: 754,
+  caption: "Paolo Veronese · Die Madonna der Familie Cuccina, um 1571 · Gemäldegalerie Alte Meister, Dresden",
+  figures: {
+    madonna:   { name: "Madonna mit Kind", cx: 15, cy: 26, rx: 9, ry: 25, note: "Kein Account. Braucht keinen." },
+    engel:     { name: "Engel", cx: 24.5, cy: 30, rx: 4.5, ry: 13 },
+    johannes:  { name: "Hl. Johannes der Täufer", cx: 10, cy: 64, rx: 7, ry: 33 },
+    hieronymus:{ name: "Hl. Hieronymus", cx: 24, cy: 60, rx: 7, ry: 30 },
+    zuanantonio:{ name: "Zuan' Antonio Cuccina", cx: 45.5, cy: 20, rx: 4.5, ry: 13, note: "Bruder. Kein Account." },
+    alvise:    { name: "Alvise Cuccina", u: "alvise.cuccina", cx: 44, cy: 46, rx: 6, ry: 20, head: [42.5, 33] },
+    fides:     { name: "Fides · Der Glaube", u: "fides.official", cx: 54, cy: 22, rx: 8, ry: 20, head: [53, 11] },
+    spes:      { name: "Spes · Die Hoffnung", cx: 65, cy: 22, rx: 5.5, ry: 16, note: "Hofft noch auf einen Account." },
+    caritas:   { name: "Caritas · Die Liebe", u: "caritas.official", cx: 74, cy: 26, rx: 6, ry: 22, head: [72.7, 16] },
+    zuanna:    { name: "Zuanna Cuccina", u: "zuanna.cuccina", cx: 55, cy: 58, rx: 9, ry: 38, head: [53, 32] },
+    antonio:   { name: "Antonio Cuccina", u: "antonio.cuccina", cx: 78, cy: 64, rx: 10, ry: 32, head: [77.5, 40] },
+    francesco: { name: "Francesco (?)", cx: 38.5, cy: 74, rx: 4.5, ry: 22, head: [37.3, 57] },
+    domenico:  { name: "Domenico (?)", cx: 44.5, cy: 55, rx: 2.5, ry: 8 },
+    marietta:  { name: "Marietta", cx: 48.5, cy: 49, rx: 3.3, ry: 13 },
+    zuanne:    { name: "Zuanne (?)", cx: 50, cy: 63, rx: 2.8, ry: 10 },
+    girolamo:  { name: "Girolamo (?)", cx: 64.5, cy: 46, rx: 4.5, ry: 16, head: [65, 35] },
+    marcantonio:{ name: "Marc' Antonio (?)", cx: 68, cy: 80, rx: 3.5, ry: 9 },
+    andrea:    { name: "Andrea (?)", cx: 89.5, cy: 55, rx: 4, ry: 19 },
+    balia:     { name: "Amme mit Zuan' Battista (?)", u: "la.balia", cx: 96, cy: 30, rx: 4.5, ry: 26, head: [94.3, 13] },
+    cane:      { name: "Ein Hund", post: "inq2", cx: 75.5, cy: 89, rx: 3, ry: 7, note: "Natürlich ein Hund. Es ist ein Veronese." },
+    palazzo:   { name: "Palazzo Cuccina", post: "z1", cx: 94.5, cy: 70, rx: 4, ry: 13 },
+    dress:     { name: "Cochenille von Francesco di Mutti", cx: 56, cy: 72, rx: 8, ry: 22, head: [56, 70], hot: false },
+    family:    { name: "Familia Cuccina", cx: 67, cy: 52, rx: 30, ry: 52, hot: false }
+  },
+  // wer ist wo im Bild? fig = Figur, note = Spruch, fig "all" = ganzes Bild
+  profiles: {
+    "zuanna.cuccina": { fig: "zuanna" },
+    "antonio.cuccina": { fig: "antonio" },
+    "alvise.cuccina": { fig: "alvise" },
+    "fides.official": { fig: "fides" },
+    "caritas.official": { fig: "caritas" },
+    "la.balia": { fig: "balia" },
+    "paolo.veronese": { fig: "all", note: "Mein Werk." },
+    "familia.cuccina": { fig: "family", note: "Die ganze Familie. Fast." },
+    "veronica.franco": { note: "Nicht im Bild. Natürlich nicht." },
+    "inquisition_venezia": { note: "Nicht im Bild. Zum Glück." },
+    "antonio.maria.cuccina": { fig: "francesco", note: "Noch nicht geboren. Aber Papa Francesco steht schon da." },
+    "girolamo.cuccina": { fig: "girolamo", note: "Nicht im Bild. Nur sein Neffe und Namensvetter." },
+    "francesco.dimutti": { fig: "dress", note: "Nicht im Bild. Aber sein Rot." },
+    "mercante.rivale": { note: "Nicht im Bild. Wer bist du überhaupt?" },
+    "duca.di.modena": { note: "Nicht im Bild. Hatte es dafür hundert Jahre an der Wand." }
+  }
+};
