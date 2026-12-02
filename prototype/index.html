@@ -75,7 +75,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .tile .ov svg{width:20px;height:20px}
 
 /* ---------- post view ---------- */
-.post{width:fit-content;max-width:100%;margin:0 auto;display:grid;grid-template-columns:auto minmax(340px,480px);gap:0;
+.post{width:fit-content;max-width:100%;margin:0 auto;display:grid;grid-template-columns:auto 88px minmax(340px,480px);gap:0;
   background:var(--paper3);border:1px solid var(--line);border-radius:4px;box-shadow:0 30px 60px -30px rgba(60,30,10,.55);overflow:hidden;
   height:calc(100vh - var(--bar) - 60px);max-height:820px}
 .post .pic{background:#1b140e;display:grid;place-items:center;overflow:hidden;height:100%;aspect-ratio:1}
@@ -233,6 +233,32 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .ptag a{display:inline-block;margin-top:4px;font-family:var(--serif);font-size:15px;color:var(--red);font-weight:600}
 .pcap{text-align:center;color:#cbb894;font-style:italic;font-size:15px;line-height:1.4;padding:0 16px}
 .pcap b{font-style:normal;font-weight:400;color:#f6ecd6;font-family:var(--display);font-size:18px}
+/* ---------- Zeitleiste 1540 bis 1748 ---------- */
+.tl{--x:24px;position:relative;display:flex;flex-direction:column;padding:26px 0;border-left:1px solid var(--line);font-family:var(--display);
+  background:linear-gradient(90deg, rgba(90,60,25,.06), transparent 40%)}
+.tl .seg{flex:1;margin-left:calc(var(--x) - 1px);border-left:2px solid rgba(43,29,18,.55)}
+.tl .seg.gap{flex:1.8;border-left:2px dotted rgba(43,29,18,.45)}
+.tl .nd{position:relative;height:0;flex:none}
+.tl .nd i{position:absolute;left:var(--x);top:0;width:11px;height:11px;border-radius:50%;transform:translate(-50%,-50%);
+  background:var(--paper3);border:1.5px solid #111;transition:.3s}
+.tl .nd span{position:absolute;left:calc(var(--x) + 12px);top:0;transform:translateY(-52%);font-size:15px;line-height:1;color:#111;white-space:nowrap}
+.tl .nd.vague i{border-color:var(--ink3)}
+.tl .nd.vague span{color:var(--ink3);font-style:italic}
+.tl .nd.cap i{width:7px;height:7px;background:var(--ink3);border:0}
+.tl .nd.cap span{font-style:italic;color:var(--ink3);font-size:13px}
+.tl .nd.cur i{width:18px;height:18px;background:radial-gradient(circle at 35% 30%,#e0485a,var(--red) 55%,var(--red2));border-color:var(--red2);box-shadow:0 0 0 4px rgba(168,22,42,.16)}
+.tl .nd.cur span{color:var(--red);font-size:17px;font-style:normal;left:calc(var(--x) + 15px)}
+.tl .nd.cur.vague span{font-style:italic}
+@media (max-width:860px), (max-aspect-ratio:1/1){
+  .tl{--y:16px;flex-direction:row;height:52px;padding:0 28px;border-left:0;border-top:1px solid var(--line);background:linear-gradient(180deg, rgba(90,60,25,.06), transparent 60%)}
+  .tl .seg{margin:var(--y) 0 0;height:0;border-left:0;border-top:2px solid rgba(43,29,18,.55)}
+  .tl .seg.gap{border-left:0;border-top:2px dotted rgba(43,29,18,.45)}
+  .tl .nd{width:0;height:auto}
+  .tl .nd i{left:0;top:var(--y)}
+  .tl .nd span,.tl .nd.cur span{left:0;top:calc(var(--y) + 13px);transform:translateX(-50%);font-size:14px}
+  .tl .nd.cur span{font-size:15px}
+  .tl .nd:not(.cur):not(.cap):not(.last) span{display:none}
+}
 </style>
 </head>
 <body>
@@ -341,6 +367,21 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     </div>`;
   }
 
+  // Zeitleiste: ein Punkt pro Jahr, dichte Jahre gleichmäßig verteilt, lange Stille gepunktet
+  const yKey = y => +y.match(/\d{4}/)[0] + (/er$/.test(y) ? -0.5 : 0); // „1570er“ steht vor „um 1571“
+  const YEARS = [...new Set(POSTS.map(p => p.year))].map(y => ({ y, k: yKey(y), vague: !/^\d{4}$/.test(y) })).sort((a,b) => a.k - b.k);
+  function timeline(p){
+    const pts = [{ y: '1540', k: 1540, cap: true }, ...YEARS];
+    let h = '';
+    pts.forEach((t, i) => {
+      if (i) h += `<span class="seg${t.k - pts[i-1].k >= 20 ? ' gap' : ''}"></span>`;
+      const last = i === pts.length - 1;
+      const cls = ['nd', t.cap && 'cap', t.vague && 'vague', t.y === p.year && 'cur', last && 'last'].filter(Boolean).join(' ');
+      h += `<span class="${cls}"><i></i><span>${esc(t.y)}${last && t.k === 1748 ? ' ✝' : ''}</span></span>`;
+    });
+    return `<div class="tl" role="img" aria-label="Zeitleiste 1540 bis 1748, dieser Beitrag: ${esc(p.year)}"><div aria-hidden="true" style="display:contents">${h}</div></div>`;
+  }
+
   function viewPost(id){
     const p = byId[id]; if(!p) return viewGrid();
     const u = P[p.user];
@@ -349,6 +390,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
         ${p.truth ? `<div class="story" id="story" role="dialog" aria-label="Hintergrund"><h4>${TRUTH[p.truth]}</h4><p>${esc(p.story)}</p><p class="src">Quelle: ${esc(p.source)}</p></div>
         <button class="cartel" id="cartel" aria-expanded="false" aria-controls="story"><i></i>📜 ${TRUTH[p.truth]}</button>` : ''}
       </div>
+      ${timeline(p)}
       <div class="panel">
         <div class="phead">${av(p.user)}<div class="who">${handle(p.user)}<span class="s">${esc(p.place)} · ${esc(p.year)}</span></div></div>
         <div class="scroll">
