@@ -313,27 +313,27 @@ Ablauf pro Station: Post lesen → Kommentar mit @Name antippen → Profil → P
 | # | Station | Bild | ➜ Sprung |
 |---|---|---|---|
 | 0 | Start-Grid | 9 zufällige Posts | Zuannas Post antippen |
-| 1 | @zuanna.cuccina · „Neues Zuhause 🏛️“ | zuanna_01_palazzo | 🔴 @antonio.cuccina: „Mein Palazzo, meine Frau, mein Kanal. 😎“ |
-| 2 | @antonio.cuccina · „Ladung angekommen 🚢“ | antonio_01_ladung | 🔴 @paolo.veronese: „Das teuerste Rot der Welt. Ich nehm alles.“ |
+| 1 | @zuanna.cuccina · „Neues Zuhause 🏛️“ | zuanna_01_new-home | 🔴 @antonio.cuccina: „Mein Palazzo, meine Frau, mein Kanal. 😎“ |
+| 2 | @antonio.cuccina · „Ladung angekommen 🚢“ | antonio_01_shipment | 🔴 @paolo.veronese: „Das teuerste Rot der Welt. Ich nehm alles.“ |
 
 ### Akt 2 · Höhepunkt
 | 3 | @paolo.veronese · „Planänderung“ | Kellertür | 🧤 @zuanna.cuccina: „Moment ... WELCHES Kind?? 😳“ |
 |---|---|---|---|
-| 4 | @zuanna.cuccina · „Familienbild fertig 🖼️“ | zuanna_03_familienbild | 🔴 @veronica.franco: „Schönes Kleid, Signora. Ihr Mann hat Geschmack ... das weiß ich aus erster Hand. 💋“ ← Auftritt der Kurtisane |
+| 4 | @zuanna.cuccina · „Familienbild fertig 🖼️“ | zuanna_03_family-portrait | 🔴 @veronica.franco: „Schönes Kleid, Signora. Ihr Mann hat Geschmack ... das weiß ich aus erster Hand. 💋“ ← Auftritt der Kurtisane |
 
 ### Akt 3 · Risse (die Affäre eskaliert)
-| 5 | @veronica.franco · „Terze rime 📜“ (1575 **(prüfen)**) | veronica_01_terze-rime | 🔴 @antonio.cuccina: „Lese ich heute Nacht. Rein literarisch.“ |
+| 5 | @veronica.franco · „Terze rime 📜“ (1575 **(prüfen)**) | veronica_01_poetry-book | 🔴 @antonio.cuccina: „Lese ich heute Nacht. Rein literarisch.“ |
 |---|---|---|---|
 | 6 | @antonio.cuccina · „Geschenk“ (Seidenhemd) | Seidenhemd | 🧤 @inquisition_venezia: „Ehebruch? Notiert. 📝“ (dazu Veronica: „Passt perfekt, Tesoro 💋 Kann es kaum erwarten bis nächsten Sonntag 😘“, Zuanna: „WELCHE Freundin, Antonio??“) |
-| 7 | @inquisition_venezia · „Vorladung: Signora Veronica Franco“ (1580 **(prüfen)**) | inquisition_01_vorladung_1580 | 🧤 @veronica.franco: „Ich komme. Und ich gehe auch wieder. 💅“ |
-| 8 | @veronica.franco · „Freigesprochen 💅“ | veronica_02_freigesprochen | 🔴 @paolo.veronese: „Glückwunsch! Ich hatte 1573 weniger Glück. 🙄“ |
+| 7 | @inquisition_venezia · „Vorladung: Signora Veronica Franco“ (1580 **(prüfen)**) | inquisition_01_summons-1580 | 🧤 @veronica.franco: „Ich komme. Und ich gehe auch wieder. 💅“ |
+| 8 | @veronica.franco · „Freigesprochen 💅“ | veronica_02_acquitted | 🔴 @paolo.veronese: „Glückwunsch! Ich hatte 1573 weniger Glück. 🙄“ |
 
 ### Akt 4 · Fall
-| 9 | @paolo.veronese · „Letztes Bild“ (1588 **(prüfen)**) | veronese_03_letztes-bild | 🔴 @antonio.maria.cuccina: „Keine Sorge, auf eure Bilder passe ich gut auf. 😇“ |
+| 9 | @paolo.veronese · „Letztes Bild“ (1588 **(prüfen)**) | veronese_02_last-painting | 🔴 @antonio.maria.cuccina: „Keine Sorge, auf eure Bilder passe ich gut auf. 😇“ |
 |---|---|---|---|
-| 10 | @antonio.maria.cuccina · „Endlich adelig ✅“ | antoniomaria_01_venduto | 🧤 @familia.cuccina: „Dieses Konto wird in Kürze stillgelegt.“ |
-| 11 | @familia.cuccina · „Dieses Konto wurde 1748 stillgelegt.“ | familia_01_stillgelegt | Ende |
+| 10 | @antonio.maria.cuccina · „Endlich adelig ✅“ | antoniomaria_01_sold | 🧤 @familia.cuccina: „Dieses Konto wird in Kürze stillgelegt.“ |
+| 11 | @familia.cuccina · „Dieses Konto wurde 1748 stillgelegt.“ | familia_01_account-closed | Ende |
 
 ### Abseits des Pfads (im Grid und in den Profilen entdeckbar)
 - @zuanna.cuccina · „Gestern Abend“ (Brot und Wein, Antonio „geschäftlich unterwegs“): versteckter Hinweis auf die Affäre
-- @inquisition_venezia · „Protokoll: Signor Veronese“ (1573, sein „Abendmahl“ zeigt Narren, Hunde und Betrunkene) · Bild: inquisition_02_protokoll-hund
+- @inquisition_venezia · „Protokoll: Signor Veronese“ (1573, sein „Abendmahl“ zeigt Narren, Hunde und Betrunkene) · Bild: inquisition_02_record-1573

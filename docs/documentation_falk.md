@@ -23,7 +23,7 @@ Für die Informationssammlung nutzten wir **Sekundärrecherche**. Ausgangspunkt 
 | Farbe und Malprozess | Im Farblack von Zuannas gemaltem Gewand ist Cochenille nachgewiesen. Ihr Vater Francesco di Mutti hielt mit einem Partner das Importmonopol für den Farbstoff. Die Untersuchung zeigt außerdem, dass Veronese die Kopfhaltung der Figur des Glaubens während des Malens änderte. [Giebe, Fuhrmann und Herm, S. 84–85 und 88][maltechnik] |
 | Weg des Zyklus | Francesco I., Herzog von Modena, erwarb die Bilder 1645. 1746 gelangten sie nach Dresden. Der Besitzerwechsel eröffnet einen Erzählabschnitt nach der Entstehung des Gemäldes. [SKD, Jahresbericht 2015, S. 54][provenienz] |
 
-![Beschriftete Reproduktion mit Madonna und Heiligen links, der Familie rechts und den Tugenden im Übergang](dokumentation-bilder/figuren-im-gemaelde.png)
+![Beschriftete Reproduktion mit Madonna und Heiligen links, der Familie rechts und den Tugenden im Übergang](documentation-images/figures-in-painting.png)
 
 *Abb. 1. Figurenübersicht zu Paolo Veroneses „Die Madonna der Familie Cuccina“, um 1571, Gal.-Nr. 224, mit Reproduktion vor der Restaurierung. Fragezeichen kennzeichnen unsichere Zuordnungen. Ausschnitt aus der [Projektunterlage „Familie Cuccina“][figuren].*
 
@@ -31,13 +31,13 @@ Für die Informationssammlung nutzten wir **Sekundärrecherche**. Ausgangspunkt 
 
 Beim **Affinity Diagramming** werden einzelne Notizen nach inhaltlicher Nähe gruppiert und die entstandenen Gruppen benannt. Auf dieser Ebene ließen sich Bild und Figuren, Familie und Handel, Malprozess sowie Besitzerwechsel als zusammengehörige Themen herausarbeiten. Abb. 2 fasst zusammen, wie sich die Themen in Beiträge und Einstiege übertragen lassen. [GOV.UK, Affinity Diagramming][affinity]
 
-![Vier Themencluster verbinden Bild und Figuren, Familie und Handel, Malprozess sowie Besitzerwechsel mit möglichen Beiträgen](dokumentation-bilder/recherche-cluster.png)
+![Vier Themencluster verbinden Bild und Figuren, Familie und Handel, Malprozess sowie Besitzerwechsel mit möglichen Beiträgen](documentation-images/research-cluster.png)
 
 *Abb. 2. Thematische Ordnung der Rechercheergebnisse und Übertragung in die geplante Web-App. Nachträgliche Darstellung des Affinity Diagramming anhand der Projektunterlagen.*
 
 Das **Mind Mapping** macht Querverbindungen zwischen diesen Themen sichtbar. Abb. 3 zeigt das am Beispiel von Zuannas rotem Gewand. Vom Kleid führen Verbindungen zum Bild, zum Farblack, zum Cochenillehandel und zur Frage, wie sich die Familie öffentlich darstellte. Solche Bezüge liefern Anknüpfungspunkte für Posts und Profilwechsel. Eine zeitliche Ordnung vom Palazzo und Bildauftrag bis zum Verkauf ergänzt das Beziehungsnetz.
 
-![Mindmap verbindet Zuannas rotes Gewand mit Gemälde, Farbmaterial, Handel und Repräsentation](dokumentation-bilder/mindmap-gewand.png)
+![Mindmap verbindet Zuannas rotes Gewand mit Gemälde, Farbmaterial, Handel und Repräsentation](documentation-images/mindmap-robe.png)
 
 *Abb. 3. Mindmap zu Zuannas rotem Gewand. Nachträgliche Darstellung anhand der recherchierten Zusammenhänge.*
 
@@ -47,7 +47,7 @@ Das **Mind Mapping** macht Querverbindungen zwischen diesen Themen sichtbar. Abb
 
 Das Konzept orientiert sich an drei Besuchsmotiven. Ein **Recharger** sucht einen ruhigen, leicht zugänglichen Museumsbesuch und soll sich bereits über die Illustrationen und kurze Beiträge orientieren können. Ein **Facilitator**, etwa eine Begleitperson mit Kindern, braucht einen gemeinsamen Gesprächsanlass. Dafür eignen sich sichtbare Details wie Zuannas rotes Kleid, die sich am Original wiederfinden lassen. Ein **Explorer** möchte aus eigener Neugier Zusammenhänge erschließen. Für diese Nutzung bietet die Verlinkung der Profile mehrere Wege durch die Geschichte. Abb. 4 übersetzt die drei Besuchsmotive in Entwurfsannahmen für die Anwendung. [John H. Falk, *Identity and the Museum Visitor Experience*][besuchsmotive]
 
-![Drei Persona-Karten mit Besuchssituationen und Gestaltungsanforderungen für Recharger, Facilitator und Explorer](dokumentation-bilder/personas.png)
+![Drei Persona-Karten mit Besuchssituationen und Gestaltungsanforderungen für Recharger, Facilitator und Explorer](documentation-images/personas.png)
 
 *Abb. 4. Recharger, Facilitator und Explorer mit Beispielen für die Nutzung vor dem Gemälde. Nachträgliche Darstellung anhand der Personas im Projektkonzept.*
 
@@ -55,7 +55,7 @@ Das Konzept orientiert sich an drei Besuchsmotiven. Ein **Recharger** sucht eine
 
 **Card Sorting** dient dazu, Begriffe und Inhalte zu gruppieren und daraus Hinweise für eine verständliche Navigation abzuleiten. Für @familia.cuccina stellt sich dabei etwa die Frage, ob Besucherinnen und Besucher das Cochenille-Thema über eine Person, ein Bilddetail oder ein Ereignis suchen würden. Die Skizze in Abb. 5 zeigt eine mögliche Gruppierung mit Begriffen aus dem Projekt. Ein Protokoll mit den konkreten Sortierungen liegt für diese Dokumentation bislang nicht vor. Im Entwurf können unterschiedliche Einstiege zum gleichen Thema führen. Das rote Gewand ist beispielsweise sowohl über Zuannas Profil als auch über einen Beitrag zum Handel erreichbar. [GOV.UK, Card Sorting][cardsorting]
 
-![Beispielkarten aus dem Projekt, sortiert in die Gruppen Personen, Bilddetails und Ereignisse](dokumentation-bilder/card-sorting.png)
+![Beispielkarten aus dem Projekt, sortiert in die Gruppen Personen, Bilddetails und Ereignisse](documentation-images/card-sorting.png)
 
 *Abb. 5. Beispiel für ein Card Sorting mit Begriffen aus dem Projekt. Nachträgliche Methodenskizze.*
 
@@ -83,11 +83,11 @@ Die fiktiven Konten geben den Figuren je eine eigene Stimme. Zuanna zeigt das Ha
 
 Auch die Gestaltung verbindet die Medienidee mit dem historischen Stoff. Pergamentoberflächen, Tintenzeichnungen und rote Wachssiegel prägen die Bildsprache. Das Konzept sieht eine klare Antiqua für Navigation und Profilnamen vor. Handschriftliche Anmutung soll in Beiträgen und Kommentaren sparsam eingesetzt werden, damit kurze Texte auch auf dem Smartphone lesbar bleiben. Die Installation ist als Lese- und Erkundungsangebot konzipiert. Die dargestellten Reaktionen gehören zur Erzählung.
 
-![Schraffierte Zeichnung eines Schiffes mit Kisten, die mit Cochenille beschriftet sind](prototype/img/antonio_01_ladung.jpg)
+![Schraffierte Zeichnung eines Schiffes mit Kisten, die mit Cochenille beschriftet sind](prototype/img/antonio_01_shipment.jpg)
 
 *Abb. 6. „Ladung angekommen“. Die KI-generierte Illustration macht aus dem recherchierten Farbhandel eine fiktive Szene am Hafen.*
 
-![Schraffierte Atelierszene mit Veronese vor dem Familienporträt und einem rot hervorgehobenen Gewand](prototype/img/zuanna_03_familienbild.jpg)
+![Schraffierte Atelierszene mit Veronese vor dem Familienporträt und einem rot hervorgehobenen Gewand](prototype/img/zuanna_03_family-portrait.jpg)
 
 *Abb. 7. „Familienbild fertig“. Die KI-generierte Illustration setzt Zuannas rotes Gewand als Blickfang ein und bietet einen Anlass, es am Original zu suchen.*
 
@@ -103,7 +103,7 @@ Das fiktive Geschenk an Veronica Franco und die daraus entstehende Affäre sind 
 
 Für den Prototyp wurde **Variante 2** gewählt. Sie zeigt die Profilwechsel über Kommentare und damit die Interaktion, die den Entwurf ausmacht. Die geplanten Hinweise auf Bilddetails sollen den Blick anschließend wieder zum Original lenken. Der automatische Feed bleibt als möglicher gemeinsamer Einstieg denkbar, von dem aus ein QR-Code zum eigenen Erkunden führt.
 
-![Skizze der Bildschirmvariante neben dem Gemälde und des Smartphone-Einstiegs über einen QR-Code](dokumentation-bilder/gestaltvarianten.png)
+![Skizze der Bildschirmvariante neben dem Gemälde und des Smartphone-Einstiegs über einen QR-Code](documentation-images/design-variants.png)
 
 *Abb. 8. Schematische Darstellung der beiden Gestaltvarianten auf Grundlage des Projektkonzepts.*
 
@@ -115,11 +115,11 @@ Die gewählte UX-Methode ist ein **Klickdummy**. Er verbindet die zentralen Ansi
 
 Der Nutzungspfad beginnt mit einem Post im Raster. Ein Kommentar führt zum Profil einer weiteren Figur. Dort lässt sich ein neuer Post öffnen. Orts- und Jahresangaben sollen helfen, Sprünge zwischen unterschiedlichen Zeitpunkten einzuordnen. Über die Startnavigation gelangt man wieder zum Raster. Abb. 9 skizziert diesen Ablauf an den ersten beiden Beiträgen des geplanten Videos. Im Projektmaterial liegen 13 Post-Illustrationen vor (Abb. 10). Der Klickdummy und der Screencast stehen noch aus.
 
-![Ablaufskizze mit drei Ansichten. Vom Raster führt der Palazzo-Beitrag zu einem Kommentar von Antonio und weiter zu seinem Profil.](dokumentation-bilder/klickpfad.png)
+![Ablaufskizze mit drei Ansichten. Vom Raster führt der Palazzo-Beitrag zu einem Kommentar von Antonio und weiter zu seinem Profil.](documentation-images/click-path.png)
 
 *Abb. 9. Geplanter Klickpfad vom Startraster über den Palazzo-Post zu Antonios Profil. Schematische Darstellung mit vorhandenen Post-Motiven.*
 
-![Auswahl von 13 schraffierten Post-Motiven, darunter Palazzo, Handelsware, Seidenhemd, Vorladung und gebrochenes Siegel](prototype/img/_uebersicht.jpg)
+![Auswahl von 13 schraffierten Post-Motiven, darunter Palazzo, Handelsware, Seidenhemd, Vorladung und gebrochenes Siegel](prototype/img/_overview.jpg)
 
 *Abb. 10. Übersicht der 13 vorhandenen KI-generierten Illustrationen für die Beiträge im Prototyp.*
 
@@ -146,7 +146,7 @@ Die stärkste Verbindung zwischen Gemälde und digitaler Erzählung entsteht dor
 
 Als nächstes würde ich einen kurzen Durchlauf mit Personen aus den vorgesehenen Besuchssituationen durchführen. Sie sollen ohne Erklärung einen Beitrag öffnen, über einen Kommentar ein Profil finden und anschließend ein erwähntes Detail am Gemälde zeigen. Danach würde ich fragen, was sie als historisch belegt und was sie als erfunden verstanden haben. So lässt sich prüfen, ob die App Orientierung bietet, zur Betrachtung des Originals anregt und ihre erzählerischen Zusätze verständlich kennzeichnet. Vor einem Einsatz im Museum sollten außerdem historische Rollen und Datierungen im Feed abgeglichen werden. Der Projektfragenkatalog nennt beispielsweise Alvise als Zuannas Ehemann. Ein Entwurf, der Antonio diese Rolle gibt, muss entsprechend überarbeitet oder als Fiktion deutlich kenntlich gemacht werden. [Fragenkatalog][fragen]
 
-[konzept]: Konzept_familia-cuccina.md
+[konzept]: concept_familia-cuccina.md
 [skd]: https://skd-online-collection.skd.museum/Details/Index/432952
 [infoblatt]: Informationsblatt_Cuccina-Zyklus_portego.pdf
 [figuren]: <Familie Cuccina.pdf>

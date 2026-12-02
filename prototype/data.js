@@ -50,7 +50,7 @@ window.PROFILES = {
 };
 
 window.POSTS = [
-  { id: "z1", user: "zuanna.cuccina", img: "img/zuanna_01_palazzo.jpg", place: "Canal Grande, Venedig", year: "1560er",
+  { id: "z1", user: "zuanna.cuccina", img: "img/zuanna_01_new-home.jpg", place: "Canal Grande, Venedig", year: "1560er",
     caption: "Neues Zuhause 🏛️ Endlich fertig, direkt am Canal Grande. #palazzogoals",
     seals: 1204, daggers: 31,
     comments: [
@@ -60,7 +60,7 @@ window.POSTS = [
       { u: "caritas.official", t: "dagger", x: "Und an die Armen denkt ihr auch? 😇" },
       { u: "antonio.cuccina", t: "seal", x: "Mein Palazzo, meine Frau, mein Kanal. 😎", jump: true }
     ] },
-  { id: "a1", user: "antonio.cuccina", img: "img/antonio_01_ladung.jpg", place: "Rialto, Venedig", year: "1560er",
+  { id: "a1", user: "antonio.cuccina", img: "img/antonio_01_shipment.jpg", place: "Rialto, Venedig", year: "1560er",
     caption: "Ladung angekommen 🚢 Cochenille aus Übersee. Wer hat, der hat. #redisthenewgold",
     seals: 987, daggers: 112,
     comments: [
@@ -70,7 +70,7 @@ window.POSTS = [
       { u: "zuanna.cuccina", t: "seal", x: "Yo! Daraus wird mein Kleid fürs Familienbild 💃" },
       { u: "paolo.veronese", t: "seal", x: "Das teuerste Rot der Welt. Ich nehm alles.", jump: true }
     ] },
-  { id: "v1", user: "paolo.veronese", img: "img/veronese_01_planaenderung.jpg", place: "Atelier, Venedig", year: "um 1571",
+  { id: "v1", user: "paolo.veronese", img: "img/veronese_01_change-of-plans.jpg", place: "Atelier, Venedig", year: "um 1571",
     caption: "Kleine Planänderung beim Cuccina-Auftrag. Manchmal muss ein Kind weichen, damit die Komposition atmet. Keine Sorge, es ist jetzt an einem ... ruhigen Ort. #behindthescenes #übermalt",
     seals: 3580, daggers: 420,
     comments: [
@@ -80,7 +80,7 @@ window.POSTS = [
       { u: "paolo.veronese", t: "dagger", x: "@inquisition_venezia schon wieder ihr 🙄" },
       { u: "zuanna.cuccina", t: "dagger", x: "Moment ... WELCHES Kind?? 😳", jump: true }
     ] },
-  { id: "z3", user: "zuanna.cuccina", img: "img/zuanna_03_familienbild.jpg", place: "Palazzo Cuccina", year: "um 1571",
+  { id: "z3", user: "zuanna.cuccina", img: "img/zuanna_03_family-portrait.jpg", place: "Palazzo Cuccina", year: "um 1571",
     caption: "Unser Familienbild ist fertig 🖼️ Vier Meter Cuccina, gemalt vom Meister persönlich. #veronese #familygoals",
     seals: 2310, daggers: 58,
     comments: [
@@ -90,7 +90,7 @@ window.POSTS = [
       { u: "veronica.franco", t: "seal", x: "Schönes Kleid, Signora. Ihr Mann hat Geschmack ... das weiß ich aus erster Hand. 💋", jump: true },
       { u: "zuanna.cuccina", t: "dagger", x: "@veronica.franco Was soll das heißen, Digga?!" }
     ] },
-  { id: "vf1", user: "veronica.franco", img: "img/veronica_01_terze-rime.jpg", place: "Venedig", year: "1575",
+  { id: "vf1", user: "veronica.franco", img: "img/veronica_01_poetry-book.jpg", place: "Venedig", year: "1575",
     caption: "Mein Gedichtband ist raus 📜 Terze rime, frisch aus der Druckerei. #poesie #venezia",
     seals: 4402, daggers: 690,
     comments: [
@@ -100,7 +100,7 @@ window.POSTS = [
       { u: "inquisition_venezia", t: "dagger", x: "Interessante Lektüre. Wir lesen mit. 📝" },
       { u: "antonio.cuccina", t: "seal", x: "Lese ich heute Nacht. Rein literarisch.", jump: true }
     ] },
-  { id: "a2", user: "antonio.cuccina", img: "img/antonio_02_geschenk.jpg", place: "Venedig", year: "1570er",
+  { id: "a2", user: "antonio.cuccina", img: "img/antonio_02_gift.jpg", place: "Venedig", year: "1570er",
     caption: "Ein kleines Geschenk für eine gute Freundin. Seide aus Lucca, nur das Beste. 😏 #geschäftlich",
     seals: 87, daggers: 1204,
     comments: [
@@ -110,7 +110,7 @@ window.POSTS = [
       { u: "fides.official", t: "dagger", x: "Ich stehe in eurem Familienbild. Nur zur Erinnerung. 😇" },
       { u: "inquisition_venezia", t: "dagger", x: "Ehebruch? Notiert. 📝", jump: true }
     ] },
-  { id: "inq1", user: "inquisition_venezia", img: "img/inquisition_01_vorladung_1580.jpg", place: "Sant'Uffizio, Venedig", year: "1580",
+  { id: "inq1", user: "inquisition_venezia", img: "img/inquisition_01_summons-1580.jpg", place: "Sant'Uffizio, Venedig", year: "1580",
     caption: "Vorladung. Signora Veronica Franco: Hexerei und unsittliches Leben werden Ihnen zur Last gelegt. Erscheinen Sie vor dem Tribunal. #protokoll",
     seals: 3, daggers: 2580,
     comments: [
@@ -120,7 +120,7 @@ window.POSTS = [
       { u: "fides.official", t: "dagger", x: "Glaube bin immer noch ich." },
       { u: "veronica.franco", t: "dagger", x: "Ich komme. Und ich gehe auch wieder. 💅", jump: true }
     ] },
-  { id: "vf2", user: "veronica.franco", img: "img/veronica_02_freigesprochen.jpg", place: "Venedig", year: "1580",
+  { id: "vf2", user: "veronica.franco", img: "img/veronica_02_acquitted.jpg", place: "Venedig", year: "1580",
     caption: "Freigesprochen 💅 Der Stuhl ist leer, die Rose bleibt. #nichtschuldig",
     seals: 6120, daggers: 404,
     comments: [
@@ -130,7 +130,7 @@ window.POSTS = [
       { u: "la.balia", t: "seal", x: "Respekt, Signora." },
       { u: "paolo.veronese", t: "seal", x: "Glückwunsch! Ich hatte 1573 weniger Glück. 🙄", jump: true }
     ] },
-  { id: "v3", user: "paolo.veronese", img: "img/veronese_03_letztes-bild.jpg", place: "Venedig", year: "1588",
+  { id: "v3", user: "paolo.veronese", img: "img/veronese_02_last-painting.jpg", place: "Venedig", year: "1588",
     caption: "Letztes Bild. Pinsel liegen, Kerze ist aus. Danke, Venedig. #1588",
     seals: 18200, daggers: 1,
     comments: [
@@ -140,7 +140,7 @@ window.POSTS = [
       { u: "veronica.franco", t: "seal", x: "Venedig wird blasser ohne dich." },
       { u: "antonio.maria.cuccina", t: "seal", x: "Keine Sorge, auf eure Bilder passe ich gut auf. 😇", jump: true }
     ] },
-  { id: "am1", user: "antonio.maria.cuccina", img: "img/antoniomaria_01_venduto.jpg", place: "Palazzo Cuccina", year: "1640er",
+  { id: "am1", user: "antonio.maria.cuccina", img: "img/antoniomaria_01_sold.jpg", place: "Palazzo Cuccina", year: "1640er",
     caption: "Endlich adelig ✅ Ein paar alte Bilder gegen einen Titel. Fairer Deal. #upgrade #venduto",
     seals: 14, daggers: 9800,
     comments: [
@@ -150,11 +150,11 @@ window.POSTS = [
       { u: "duca.di.modena", t: "seal", x: "Schmücken jetzt meinen Palast. 😌" },
       { u: "familia.cuccina", t: "dagger", x: "Dieses Konto wird in Kürze stillgelegt.", jump: true }
     ] },
-  { id: "fam1", user: "familia.cuccina", img: "img/familia_01_stillgelegt.jpg", place: "Venedig", year: "1748",
+  { id: "fam1", user: "familia.cuccina", img: "img/familia_01_account-closed.jpg", place: "Venedig", year: "1748",
     caption: "Dieses Konto wurde 1748 stillgelegt.",
     seals: 0, daggers: 0, comments: [], closed: true },
   // abseits des Pfads
-  { id: "z2", user: "zuanna.cuccina", img: "img/zuanna_02_gestern-abend.jpg", place: "Palazzo Cuccina", year: "1570er",
+  { id: "z2", user: "zuanna.cuccina", img: "img/zuanna_02_last-night.jpg", place: "Palazzo Cuccina", year: "1570er",
     caption: "Gestern Abend: frisches Brot und eine Coppa Wein. Mehr braucht es nicht. #bescheiden #dolcevita",
     seals: 1204, daggers: 12,
     comments: [
@@ -164,7 +164,7 @@ window.POSTS = [
       { u: "la.balia", t: "dagger", x: "Und die Reste kriegt wieder die Amme." },
       { u: "antonio.cuccina", t: "seal", x: "Tut mir leid, dass ich nicht da war ... geschäftlich unterwegs." }
     ] },
-  { id: "inq2", user: "inquisition_venezia", img: "img/inquisition_02_protokoll-hund.jpg", place: "Sant'Uffizio, Venedig", year: "1573",
+  { id: "inq2", user: "inquisition_venezia", img: "img/inquisition_02_record-1573.jpg", place: "Sant'Uffizio, Venedig", year: "1573",
     caption: "Protokoll. Signor Paolo Caliari, genannt Veronese: Ihr „Abendmahl“ zeigt Narren, Hunde und Betrunkene. Erklären Sie sich. #protokoll",
     seals: 2, daggers: 3011,
     comments: [

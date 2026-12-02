@@ -253,7 +253,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
         <button class="shuffle" id="shuf">neu mischen</button>
       </div>
       <div class="grid">${gridIds.map(id=>tile(byId[id])).join('')}</div>
-      <a class="handy" href="qr/qr_karte_A6.png" target="_blank" rel="noopener"><img src="qr/qr_familia-cuccina.png" alt="QR-Code zur Web-App"><span>Willst du mitlesen? Scanne den Code und lies auf dem Handy weiter.</span></a>
+      <a class="handy" href="qr/qr_card_A6.png" target="_blank" rel="noopener"><img src="qr/qr_familia-cuccina.png" alt="QR-Code zur Web-App"><span>Willst du mitlesen? Scanne den Code und lies auf dem Handy weiter.</span></a>
       <p class="foot">Prototyp · Projektarbeit26 · Gruppe 08 · Figuren und Hintergründe aus Veroneses „Madonna der Familie Cuccina“, Geschichten frei erfunden</p>
     </section>`;
     document.getElementById('shuf').onclick = () => { gridIds = newGrid(); viewGrid(); };
