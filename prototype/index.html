@@ -75,10 +75,12 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .tile .ov svg{width:20px;height:20px}
 
 /* ---------- post view ---------- */
-.post{width:fit-content;max-width:100%;margin:0 auto;display:grid;grid-template-columns:auto 88px minmax(340px,480px);gap:0;
+/* Bildseite = was zuerst knapp wird: Höhe des Fensters oder Breite (Bild + Zeitleiste + Kommentare); so wird alles kleiner statt gequetscht */
+.post{--side:min(calc(100vh - var(--bar) - 60px), 820px, calc(100vw - 2 * clamp(12px,3vw,32px) - 88px - 340px - 20px));
+  width:fit-content;max-width:100%;margin:0 auto;display:grid;grid-template-columns:var(--side) 88px minmax(340px,480px);gap:0;
   background:var(--paper3);border:1px solid var(--line);border-radius:4px;box-shadow:0 30px 60px -30px rgba(60,30,10,.55);overflow:hidden;
-  height:calc(100vh - var(--bar) - 60px);max-height:820px}
-.post .pic{background:#1b140e;display:grid;place-items:center;overflow:hidden;height:100%;aspect-ratio:1}
+  height:var(--side)}
+.post .pic{background:#1b140e;display:grid;place-items:center;overflow:hidden;width:var(--side);height:100%;aspect-ratio:1}
 .post .pic img{width:100%;height:100%;object-fit:contain;display:block}
 .panel{display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--line)}
 .phead{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
@@ -111,9 +113,9 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .stats .yr{margin-left:auto;font-style:italic;color:var(--ink3);font-size:15px}
 .closed-note{font-family:var(--display);font-style:italic;color:var(--ink2);text-align:center;padding:30px 10px;font-size:20px}
 
-@media (max-width:860px), (max-aspect-ratio:1/1){
+@media (max-width:960px), (max-aspect-ratio:1/1){
   .post{grid-template-columns:1fr;height:auto;max-height:none;width:auto}
-  .post .pic{aspect-ratio:1;height:auto}
+  .post .pic{aspect-ratio:1;height:auto;width:auto}
   .panel{border-left:0;border-top:1px solid var(--line)}
   .scroll{overflow:visible}
 }
@@ -249,7 +251,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .tl .nd.cur i{width:18px;height:18px;background:radial-gradient(circle at 35% 30%,#e0485a,var(--red) 55%,var(--red2));border-color:var(--red2);box-shadow:0 0 0 4px rgba(168,22,42,.16)}
 .tl .nd.cur span{color:var(--red);font-size:17px;font-style:normal;left:calc(var(--x) + 15px)}
 .tl .nd.cur.vague span{font-style:italic}
-@media (max-width:860px), (max-aspect-ratio:1/1){
+@media (max-width:960px), (max-aspect-ratio:1/1){
   .tl{--y:16px;flex-direction:row;height:52px;padding:0 28px;border-left:0;border-top:1px solid var(--line);background:linear-gradient(180deg, rgba(90,60,25,.06), transparent 60%)}
   .tl .seg{margin:var(--y) 0 0;height:0;border-left:0;border-top:2px solid rgba(43,29,18,.55)}
   .tl .seg.gap{border-left:0;border-top:2px dotted rgba(43,29,18,.45)}
