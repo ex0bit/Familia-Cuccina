@@ -167,14 +167,16 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 /* ---------- Wahrheits-Rahmen ---------- */
 .t-gold,.f-gold,.lg-gold{--fr:linear-gradient(135deg,#7a5a22,#f0d27a 22%,#9a7430 45%,#e2bf62 70%,#6a4a1a)}
 .t-silver,.f-silver,.lg-silver{--fr:linear-gradient(135deg,#5f656b,#f2f4f6 22%,#8c9298 45%,#dde1e4 70%,#4f555b)}
-.tile.t-gold:after,.tile.t-silver:after,.pic.f-gold:after,.pic.f-silver:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+.t-none,.f-none,.lg-none{--fr:linear-gradient(135deg,#c4bba9,#ebe5d8 25%,#cfc7b6 50%,#e4ddcf 75%,#bbb19f)}
+.tile.t-gold:after,.tile.t-silver:after,.tile.t-none:after,.pic.f-gold:after,.pic.f-silver:after,.pic.f-none:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
   border:5px solid transparent;border-image:var(--fr) 1;box-shadow:inset 0 0 0 1px rgba(40,25,5,.45), inset 0 0 12px rgba(0,0,0,.35)}
 .post .pic{position:relative}
-.pic.f-gold:after,.pic.f-silver:after{border-width:10px}
+.pic.f-gold:after,.pic.f-silver:after,.pic.f-none:after{border-width:10px}
+.tile.t-none:after,.pic.f-none:after{opacity:.75;box-shadow:inset 0 0 0 1px rgba(40,25,5,.18)}
 .legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:10px;font-family:var(--display);font-style:italic;color:var(--ink2);font-size:15px}
 .legend span{display:inline-flex;align-items:center;gap:7px}
 .legend i{width:16px;height:16px;border-radius:2px;background:var(--fr,transparent);box-shadow:inset 0 0 0 1px rgba(40,25,5,.35)}
-.legend .lg-none i{box-shadow:inset 0 0 0 1px var(--line)}
+.legend .lg-none i{opacity:.75}
 
 /* ---------- Cartellino + Hintergrund ---------- */
 .cartel{position:absolute;left:50%;bottom:24px;z-index:3;transform:translateX(-50%) rotate(-1.5deg);display:flex;align-items:center;gap:8px;
@@ -321,6 +323,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
   const PT = window.PAINTING;
   const TRUTH = { gold: 'Historisch belegt', silver: 'Frei nach der Geschichte' };
 
+  const th = src => src.replace('img/', 'img/thumb/'); // 600px-Vorschau fürs Grid, volle Größe nur im Beitrag
   const ico = (id, cls='') => `<svg class="${cls}"><use href="#i-${id}"/></svg>`;
   const fmt = n => n.toLocaleString('de-DE');
   const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
@@ -339,8 +342,8 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
   }
 
   function tile(p, extra=''){
-    return `<a class="tile${p.truth?' t-'+p.truth:''}" href="#/p/${p.id}" data-id="${p.id}">
-      <img src="${p.img}" alt="Zeichnung zum Beitrag von @${p.user}: ${esc(p.caption.slice(0,80))}" loading="lazy">
+    return `<a class="tile t-${p.truth||'none'}" href="#/p/${p.id}" data-id="${p.id}">
+      <img src="${th(p.img)}" alt="Zeichnung zum Beitrag von @${p.user}: ${esc(p.caption.slice(0,80))}" loading="lazy">
       ${extra}
       <div class="ov"><span>${ico('seal')}${fmt(p.seals)}</span><span>${ico('dagger')}${fmt(p.daggers)}</span></div>
     </a>`;
@@ -355,7 +358,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
       </div>
       <div class="grid">${gridIds.map(id=>tile(byId[id])).join('')}</div>
       <a class="handy" href="qr/qr_card_A6.png" target="_blank" rel="noopener"><img src="qr/qr_familia-cuccina.png" alt="QR-Code zur Web-App"><span>Willst du mitlesen? Scanne den Code und lies auf dem Handy weiter.</span></a>
-      <p class="legend"><span class="lg-gold"><i></i>Goldrahmen: historisch belegt</span><span class="lg-silver"><i></i>Silberrahmen: frei nach der Geschichte</span><span class="lg-none"><i></i>ohne Rahmen: frei erfunden</span></p>
+      <p class="legend"><span class="lg-gold"><i></i>Goldrahmen: historisch belegt</span><span class="lg-silver"><i></i>Silberrahmen: frei nach der Geschichte</span><span class="lg-none"><i></i>grauer Rahmen: frei erfunden</span></p>
       <p class="foot">Prototyp · Projektarbeit26 · Gruppe 08 · Figuren und Hintergründe aus Veroneses „Madonna der Familie Cuccina“</p>
     </section>`;
     document.getElementById('shuf').onclick = () => { gridIds = newGrid(); viewGrid(); };
@@ -388,7 +391,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     const p = byId[id]; if(!p) return viewGrid();
     const u = P[p.user];
     app.innerHTML = `<article class="post view">
-      <div class="pic${p.truth?' f-'+p.truth:''}"><img id="pimg" src="${p.img}" alt="Zeichnung: ${esc(p.caption.slice(0,90))}">
+      <div class="pic f-${p.truth||'none'}"><img id="pimg" src="${p.img}" style="background:url(${th(p.img)}) center/contain no-repeat" alt="Zeichnung: ${esc(p.caption.slice(0,90))}">
         ${p.truth ? `<div class="story" id="story" role="dialog" aria-label="Hintergrund"><h4>${TRUTH[p.truth]}</h4><p>${esc(p.story)}</p><p class="src">Quelle: ${esc(p.source)}</p></div>
         <button class="cartel" id="cartel" aria-expanded="false" aria-controls="story"><i></i>📜 ${TRUTH[p.truth]}</button>` : ''}
       </div>
@@ -409,7 +412,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     // zoom-in transition from the clicked tile
     if (lastRect && lastImg === p.img) {
       const target = document.getElementById('pimg');
-      const fly = document.createElement('img'); fly.src = p.img; fly.className='fly';
+      const fly = document.createElement('img'); fly.src = th(p.img); fly.className='fly';
       Object.assign(fly.style,{left:lastRect.left+'px',top:lastRect.top+'px',width:lastRect.width+'px',height:lastRect.height+'px'});
       document.body.appendChild(fly);
       target.style.opacity = 0;
@@ -520,7 +523,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     if (pr.archive) {
       const traces = POSTS.flatMap(p => p.comments.filter(c=>c.u===u).map(c=>({p,c})));
       body = `<div class="archive"><h3>Archiv-Profil · nur Spuren in fremden Beiträgen</h3>
-        ${traces.map(({p,c})=>`<a class="trace" href="#/p/${p.id}"><img src="${p.img}" alt=""><div><div class="x">${esc(c.x)}</div><div class="on">${c.dead?'✝ aus dem Jenseits · ':''}bei @${p.user} · ${esc(p.year)}</div></div></a>`).join('') || '<p class="empty">Keine Spuren erhalten.</p>'}
+        ${traces.map(({p,c})=>`<a class="trace" href="#/p/${p.id}"><img src="${th(p.img)}" alt="" loading="lazy"><div><div class="x">${esc(c.x)}</div><div class="on">${c.dead?'✝ aus dem Jenseits · ':''}bei @${p.user} · ${esc(p.year)}</div></div></a>`).join('') || '<p class="empty">Keine Spuren erhalten.</p>'}
       </div>`;
     } else {
       body = `<div class="pgrid">${own.map(p=>tile(p, `<span class="yr">${esc(p.year)}</span>`)).join('')}</div>`;

@@ -4,7 +4,7 @@ Klickbarer Prototyp (Variante 2: Web-App per QR-Code) für die Projektarbeit26, 
 
 - `index.html` – App (Explore-Grid → Post → @Profil → …), responsiv für Desktop, Tablet und Smartphone
 - `data.js` – alle Profile, Posts und Kommentare (🔴 Siegel = Zustimmung, Stilett = Ablehnung, ✝ = aus dem Jenseits)
-- `img/` – 13 Post-Zeichnungen und `painting_veronese-cuccina.jpg` (das Gemälde, gemeinfrei)
+- `img/` – 13 Post-Zeichnungen (progressive JPGs, 1024 px; `img/thumb/` 600 px fürs Grid) und `painting_veronese-cuccina.jpg` (das Gemälde, gemeinfrei)
 
 ## Wahr oder erfunden?
 - **Goldrahmen** = historisch belegt, **Silberrahmen** = frei nach der Geschichte, **ohne Rahmen** = frei erfunden (`truth` in `data.js`)
