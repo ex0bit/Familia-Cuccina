@@ -33,7 +33,7 @@ window.PROFILES = {
   "inquisition_venezia": {
     name: "Sant'Uffizio Venezia", role: "Heilige Inquisition", years: "seit 1547",
     bio: "Wir lesen mit. Wir sehen zu. Wir protokollieren.",
-    followers: "∞", color: "#1b1410"
+    followers: "∞", color: "#1b1410", verified: true
   },
   "antonio.maria.cuccina": {
     name: "Antonio Maria Cuccina", role: "Erbe", years: "† 1644",
@@ -98,7 +98,7 @@ window.POSTS = [
       { u: "zuanna.cuccina", t: "dagger", x: "Hab nachgezählt, @paolo.veronese. Da fehlt eins... 😤" },
       { u: "veronica.franco", t: "seal", x: "Schönes Kleid, Signora. Ihr Mann hat Geschmack... das weiß ich aus erster Hand. 💋", jump: true },
       { u: "zuanna.cuccina", t: "dagger", x: "@veronica.franco, was soll das heißen, du Kurtisane?! 😡 \n Anwalt ist eingeschaltet! 📜" },
-      { u: "veronica.franco", t: "seal", x: "@zuanna.cuccina, und stolz drauf... 💋" }
+      { u: "veronica.franco", t: "seal", x: "@zuanna.cuccina, und stolz drauf... sue me! 💋" }
     ] },
   { id: "vf1", user: "veronica.franco", img: "img/veronica_01_poetry-book.jpg", place: "Venedig", year: "1575",
     truth: "gold", story: "Veronica Franco war Kurtisane und eine der gefeiertsten Dichterinnen Venedigs. 1575 erschienen ihre „Terze rime“, Liebesgedichte im Versmaß Dantes.",
@@ -161,7 +161,7 @@ window.POSTS = [
   { id: "am1", user: "antonio.maria.cuccina", img: "img/antoniomaria_01_sold.jpg", place: "Palazzo Cuccina", year: "1640er",
     truth: "gold", story: "Antonio Maria Cuccina verkaufte den Zyklus an den Herzog von Modena, der Überlieferung nach für einen Adelstitel. 1746 kamen die Bilder nach Dresden, wo sie bis heute hängen.",
     source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018",
-    caption: "Endlich adelig ✅ Ein paar alte Bilder gegen einen Titel. Fairer Deal. #upgrade #venduto",
+    caption: "Endlich adelig! ✅ \n Ein paar alte Bilder gegen einen Titel. Fairer Deal. #upgrade #venduto",
     seals: 14, daggers: 9800,
     comments: [
       { u: "girolamo.cuccina", t: "dagger", dead: true, x: "14 Jahre Grundstücke gekauft. Und DU verkaufst die Bilder?! 😡" },
