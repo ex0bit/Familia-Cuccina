@@ -9,7 +9,6 @@
 | Zeichnungen in `prototype/img/` (KI-unterstützt erstellt, mit Gemini überarbeitet) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de) |
 | Gemälde: Paolo Veronese, Die Madonna der Familie Cuccina (um 1571), Gemäldegalerie Alte Meister Dresden | gemeinfrei (Google Art Project via Wikimedia Commons) |
 | Schriften EB Garamond, IM Fell English, Caveat (`prototype/fonts/`) | SIL Open Font License 1.1 |
-| QR-Code und Link zu „AR Image Tracking“ von Felix & Konrad | gehört deren Projekt, nicht Teil dieser Lizenz |
 | Kursmaterial in `assignment/` und Präsentationen | nicht von uns, nicht Teil dieser Lizenz |
 
 ## So nennt ihr uns

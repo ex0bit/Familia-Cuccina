@@ -33,13 +33,6 @@ figcaption b{font-style:normal;font-weight:400;color:var(--paper3)}
 .hint{font-size:16px;color:var(--ink2);margin-top:12px;line-height:1.3}
 .legend{font-style:italic;color:var(--ink3);font-size:14px;margin-top:8px}
 .go{display:none;margin-top:14px;padding:12px 18px;border-radius:999px;background:var(--red);color:#fff;font-family:"IM Fell English",Georgia,serif;font-size:20px;text-decoration:none}
-/* Nachbar-Installation: bewusst kleiner und schlichter als unsere Karte */
-.next{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;text-align:left;padding:14px 16px;background:#e3d6b8;background-image:none;box-shadow:0 20px 40px -22px rgba(0,0,0,.9)}
-.next .kicker{font-style:italic;color:var(--ink3);font-size:14px;line-height:1.1}
-.next h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;font-size:21px;line-height:1.1;margin:3px 0 2px}
-.next .by{font-size:16px;color:var(--ink2)}
-.qr2{display:block;width:96px;height:96px;background:#fff;padding:4px;border-radius:3px}
-.go2{display:none;margin-top:8px;font-size:16px;color:var(--red);font-weight:400;text-decoration:underline}
 .credit{grid-column:1 / -1;justify-self:end;text-align:right;font-style:italic;font-size:14px;color:#a8977a;line-height:1.5}
 .credit a{color:#e3cf9f;text-decoration:none;border-bottom:1px solid rgba(227,207,159,.4)}
 .credit a:hover{color:#fff}
@@ -48,7 +41,7 @@ figcaption b{font-style:normal;font-weight:400;color:var(--paper3)}
   .side{width:100%;max-width:420px;justify-self:center}
   .credit{justify-self:center;text-align:center}
 }
-@media (pointer:coarse){ .qr,.qr2{display:none} .go,.go2{display:inline-block} .hint.desk{display:none} .next{grid-template-columns:1fr} }
+@media (pointer:coarse){ .qr{display:none} .go{display:inline-block} .hint.desk{display:none} }
 @media (pointer:fine){ .hint.touch{display:none} }
 </style>
 </head>
@@ -71,15 +64,6 @@ figcaption b{font-style:normal;font-weight:400;color:var(--paper3)}
     <p class="hint desk">Scanne den Code mit dem Handy und folge der Familie durch Aufstieg, Affären und Fall.</p>
     <p class="hint touch">Folge der Familie durch Aufstieg, Affären und Fall, Venedig 1571 bis 1748.</p>
     <p class="legend">Figuren aus dem Gemälde · Wahres im Goldrahmen</p>
-  </aside>
-  <aside class="card next" aria-label="Weitere Installation">
-    <a href="https://www.felix-keil.de/museumsinstallation/"><img class="qr2" src="landing/qr/qr_ar-image-tracking.png" alt="QR-Code zur Installation AR Image Tracking"></a>
-    <div>
-      <p class="kicker">Auch interaktiv:</p>
-      <h2>AR Image Tracking</h2>
-      <p class="by">von Felix &amp; Konrad</p>
-      <a class="go2" href="https://www.felix-keil.de/museumsinstallation/">Zur Installation</a>
-    </div>
   </aside>
   </div>
   <footer class="credit">
