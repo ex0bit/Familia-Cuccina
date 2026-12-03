@@ -103,9 +103,13 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
 .c .body .h:hover{color:var(--red)}
 .c .body .x{font-family:var(--hand);font-size:clamp(22px,1.9vw,25px);line-height:1.15;color:#2a1a10}
 .c.dagger .body .x{color:#3a160f}
-.c.dead{opacity:.72}
-.c.dead .h:after{content:" ✝";color:var(--ink3)}
-.c.dead .x{font-style:normal}
+/* Kommentare aus dem Jenseits: Grabhügel am Namen, graues Profilbild, geisterhafte Schrift */
+.c.dead{position:relative;margin:4px -10px;padding:12px 10px;border-radius:8px;border-bottom-color:transparent;
+  background:linear-gradient(90deg, rgba(70,62,55,.13), rgba(70,62,55,.04) 70%, transparent)}
+.c.dead .av{filter:grayscale(1) contrast(.85) brightness(1.05)}
+.c.dead .body .x{color:#4d4741;font-style:normal;text-shadow:0 0 8px rgba(120,110,100,.45)}
+.rip{display:inline-flex;align-items:center;gap:5px;margin-left:8px;vertical-align:-3px;font-family:var(--display);font-style:italic;font-size:14px;color:var(--ink3);white-space:nowrap}
+.rip svg{width:24px;height:24px}
 .c.jump{position:relative}
 .stats{display:flex;align-items:center;gap:18px;padding:12px 18px;border-top:1px solid var(--line);font-family:var(--display);font-size:18px}
 .stats span{display:flex;align-items:center;gap:7px}
@@ -263,6 +267,8 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
   .tl .nd.cur span{font-size:15px}
   .tl .nd:not(.cur):not(.cap):not(.last) span{display:none}
 }
+/* Zeilenumbrüche aus data.js ("\n") anzeigen */
+.cap,.c .body .x,.trace .x,.story p{white-space:pre-line}
 </style>
 </head>
 <body>
@@ -304,6 +310,13 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
       <path d="M14.7 22.4h2.6M14.7 24.2h2.6M14.7 26h2.6" stroke="#a8843a" stroke-width=".5"/>
       <circle cx="16" cy="29.2" r="1.9" fill="#a8843a" stroke="#2b1d12" stroke-width=".8"/>
     </g>
+  </symbol>
+  <symbol id="i-grave" viewBox="0 0 24 24">
+    <path d="M1.5 22.5 Q12 12.5 22.5 22.5 Z" fill="#6b4a2b" stroke="#2b1d12" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M5 21.2c1.5-1.6 3.2-2.6 5-3M14.5 18.6c1.8.4 3.4 1.3 4.6 2.6" stroke="#8a6a45" stroke-width=".8" fill="none" stroke-linecap="round"/>
+    <path d="M10.6 2.5h2.8v4h3.6v2.8h-3.6v8.6h-2.8V9.3H7V6.5h3.6z" fill="#9b958c" stroke="#2b1d12" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M11.3 3.4v13.4" stroke="#d8d3ca" stroke-width=".7" opacity=".8"/>
+    <path d="M4 22.4l.6-1.6.5 1.4M18.6 22.4l.5-1.5.6 1.5" stroke="#4d6b2e" stroke-width=".8" fill="none" stroke-linecap="round"/>
   </symbol>
   <symbol id="i-ver" viewBox="0 0 16 16">
     <path fill="#a8843a" d="M8 .6l1.6 1.3 2-.3.8 1.9 1.9.8-.3 2L15.4 8l-1.4 1.7.3 2-1.9.8-.8 1.9-2-.3L8 15.4l-1.6-1.3-2 .3-.8-1.9-1.9-.8.3-2L.6 8l1.4-1.7-.3-2 1.9-.8.8-1.9 2 .3z"/>
@@ -368,7 +381,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     return `<div style="animation-delay:${180+i*90}ms" class="c ${c.t}${c.dead?' dead':''}${c.jump?' jump':''}">
       <div class="mark" title="${c.t==='seal'?'Siegel (Zustimmung)':'Stilett (Ablehnung)'}">${ico(c.t)}</div>
       ${av(c.u,'sm')}
-      <div class="body">${handle(c.u)}<div class="x">${rich(c.x)}</div></div>
+      <div class="body">${handle(c.u)}${c.dead ? `<span class="rip">${ico('grave')}aus dem Jenseits</span>` : ''}<div class="x">${rich(c.x)}</div></div>
     </div>`;
   }
 
@@ -523,7 +536,7 @@ main{padding:calc(var(--bar) + 20px) clamp(12px,3vw,32px) 40px;min-height:100%}
     if (pr.archive) {
       const traces = POSTS.flatMap(p => p.comments.filter(c=>c.u===u).map(c=>({p,c})));
       body = `<div class="archive"><h3>Archiv-Profil · nur Spuren in fremden Beiträgen</h3>
-        ${traces.map(({p,c})=>`<a class="trace" href="#/p/${p.id}"><img src="${th(p.img)}" alt="" loading="lazy"><div><div class="x">${esc(c.x)}</div><div class="on">${c.dead?'✝ aus dem Jenseits · ':''}bei @${p.user} · ${esc(p.year)}</div></div></a>`).join('') || '<p class="empty">Keine Spuren erhalten.</p>'}
+        ${traces.map(({p,c})=>`<a class="trace" href="#/p/${p.id}"><img src="${th(p.img)}" alt="" loading="lazy"><div><div class="x">${esc(c.x)}</div><div class="on">${c.dead?`<span class="rip" style="margin:0 6px 0 0">${ico('grave')}aus dem Jenseits</span>· `:''}bei @${p.user} · ${esc(p.year)}</div></div></a>`).join('') || '<p class="empty">Keine Spuren erhalten.</p>'}
       </div>`;
     } else {
       body = `<div class="pgrid">${own.map(p=>tile(p, `<span class="yr">${esc(p.year)}</span>`)).join('')}</div>`;

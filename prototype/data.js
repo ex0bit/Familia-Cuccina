@@ -58,23 +58,23 @@ window.POSTS = [
     caption: "Neues Zuhause 🏛️ Endlich fertig, direkt am Canal Grande. #palazzogoals",
     seals: 1204, daggers: 31,
     comments: [
-      { u: "girolamo.cuccina", t: "seal", x: "14 Jahre Grundstücke zusammengekauft, Digga. Bitte." },
+      { u: "girolamo.cuccina", t: "seal", x: "14 Jahre Grundstücke zusammengekauft, Bruder. You're welcome! 😘" },
       { u: "paolo.veronese", t: "seal", x: "Den mal ich euch mal von der Gondel aus." },
-      { u: "la.balia", t: "dagger", x: "Und wer putzt die 60 Fenster? Genau." },
+      { u: "la.balia", t: "dagger", x: "Und wer putzt die 60 Fenster? Genau. 🤬" },
       { u: "caritas.official", t: "dagger", x: "Und an die Armen denkt ihr auch? 😇" },
-      { u: "antonio.cuccina", t: "seal", x: "Mein Palazzo, meine Frau, mein Kanal. 😎", jump: true }
+      { u: "antonio.cuccina", t: "seal", x: "Mein Palazzo, mein Kanal, meine Frau, mein Block...! 🎤", jump: true }
     ] },
   { id: "a1", user: "antonio.cuccina", img: "img/antonio_01_shipment.jpg", place: "Rialto, Venedig", year: "1560er",
     truth: "silver", story: "Zuannas Vater Francesco di Mutti hielt mit seinem Partner Venturino Cornovì dalla Vecchia das Importmonopol für Cochenille, den teuersten roten Farbstoff der Zeit. Genau dieses Rot leuchtet in Zuannas Kleid.",
     source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018, S. 88",
-    caption: "Ladung angekommen 🚢 Cochenille aus Übersee. Wer hat, der hat. #redisthenewgold",
+    caption: "Ladung angekommen 🚢 Cochenille aus Übersee. Wer hat, der kann.\n Von wegen orange is the new black... #redisthenewgold",
     seals: 987, daggers: 112,
     comments: [
-      { u: "francesco.dimutti", t: "seal", x: "Mein Monopol, mein Schwiegersohn, mein Stolz." },
+      { u: "francesco.dimutti", t: "seal", x: "Mein Monopol, mein Schwiegersohn, mein Stolz. 🤩" },
       { u: "mercante.rivale", t: "dagger", x: "Deine Mudda handelt mit Rost." },
       { u: "inquisition_venezia", t: "dagger", x: "Läuse aus der Neuen Welt. Wir prüfen das." },
       { u: "zuanna.cuccina", t: "seal", x: "Yo! Daraus wird mein Kleid fürs Familienbild 💃" },
-      { u: "paolo.veronese", t: "seal", x: "Das teuerste Rot der Welt. Ich nehm alles.", jump: true }
+      { u: "paolo.veronese", t: "seal", x: "Das teuerste Rot der Welt. I can haz? 🥹", jump: true }
     ] },
   { id: "v1", user: "paolo.veronese", img: "img/veronese_01_change-of-plans.jpg", place: "Atelier, Venedig", year: "um 1571",
     truth: "gold", story: "Infrarot und Röntgenbilder zeigen ein Kind vor Zuannas Rock, das sie ursprünglich umarmte. Veronese übermalte es mit dem Rot des Kleides und rückte auch den Kopf des Glaubens gerade.",
@@ -85,8 +85,8 @@ window.POSTS = [
       { u: "fides.official", t: "seal", x: "Und meinen Kopf hast du auch geradegerückt, danke 🙏" },
       { u: "alvise.cuccina", t: "seal", x: "Meister, du machst das schon ❤️" },
       { u: "inquisition_venezia", t: "dagger", x: "Wir behalten deine Bilder im Auge." },
-      { u: "paolo.veronese", t: "dagger", x: "@inquisition_venezia schon wieder ihr 🙄" },
-      { u: "zuanna.cuccina", t: "dagger", x: "Moment ... WELCHES Kind?? 😳", jump: true }
+      { u: "paolo.veronese", t: "dagger", x: "@inquisition_venezia, hat jemand die 0 gewählt? 🙄" },
+      { u: "zuanna.cuccina", t: "dagger", x: "Moment... hab ich mich schon wieder verzählt?? 😳😱", jump: true }
     ] },
   { id: "z3", user: "zuanna.cuccina", img: "img/zuanna_03_family-portrait.jpg", place: "Palazzo Cuccina", year: "um 1571",
     truth: "gold", story: "Veronese malte das Bild um 1571 für den Portego, die große Halle des Palazzo Cuccina: 167 mal 416 Zentimeter. Rechts kniet die Familie, links thront die Madonna, getrennt durch zwei Säulen.",
@@ -94,11 +94,11 @@ window.POSTS = [
     caption: "Unser Familienbild ist fertig 🖼️ Vier Meter Cuccina, gemalt vom Meister persönlich. #veronese #familygoals",
     seals: 2310, daggers: 58,
     comments: [
-      { u: "paolo.veronese", t: "seal", x: "Bestes Rot meiner Karriere." },
-      { u: "fides.official", t: "seal", x: "Ich steh in der Mitte. Endlich. 😇" },
-      { u: "zuanna.cuccina", t: "dagger", x: "Moment ... wo ist eigentlich das Kind vor meinem Rock hin??" },
-      { u: "veronica.franco", t: "seal", x: "Schönes Kleid, Signora. Ihr Mann hat Geschmack ... das weiß ich aus erster Hand. 💋", jump: true },
-      { u: "zuanna.cuccina", t: "dagger", x: "@veronica.franco Was soll das heißen, Digga?!" }
+      { u: "fides.official", t: "seal", x: "Ich steh in der Mitte. Die nächste Runde geht auf mich! 😎" },
+      { u: "zuanna.cuccina", t: "dagger", x: "Hab nachgezählt, @paolo.veronese. Da fehlt eins... 😤" },
+      { u: "veronica.franco", t: "seal", x: "Schönes Kleid, Signora. Ihr Mann hat Geschmack... das weiß ich aus erster Hand. 💋", jump: true },
+      { u: "zuanna.cuccina", t: "dagger", x: "@veronica.franco, was soll das heißen, du Kurtisane?! 😡 \n Anwalt ist eingeschaltet! 📜" },
+      { u: "veronica.franco", t: "seal", x: "@zuanna.cuccina, und stolz drauf... 💋" }
     ] },
   { id: "vf1", user: "veronica.franco", img: "img/veronica_01_poetry-book.jpg", place: "Venedig", year: "1575",
     truth: "gold", story: "Veronica Franco war Kurtisane und eine der gefeiertsten Dichterinnen Venedigs. 1575 erschienen ihre „Terze rime“, Liebesgedichte im Versmaß Dantes.",
@@ -106,19 +106,19 @@ window.POSTS = [
     caption: "Mein Gedichtband ist raus 📜 Terze rime, frisch aus der Druckerei. #poesie #venezia",
     seals: 4402, daggers: 690,
     comments: [
-      { u: "zuanna.cuccina", t: "dagger", x: "Yo, Antonio. Wir müssen reden." },
-      { u: "paolo.veronese", t: "seal", x: "Endlich jemand, der mit Worten malt." },
+      { u: "zuanna.cuccina", t: "dagger", x: "Yo, Antonio. Wir müssen reden..." },
+      { u: "paolo.veronese", t: "seal", x: "Endlich jemand, der mit Worten malt. Schwester im Herzen... ❤️" },
       { u: "fides.official", t: "dagger", x: "So viel Leidenschaft ... ich bin raus." },
       { u: "inquisition_venezia", t: "dagger", x: "Interessante Lektüre. Wir lesen mit. 📝" },
       { u: "antonio.cuccina", t: "seal", x: "Lese ich heute Nacht. Rein literarisch.", jump: true }
     ] },
   { id: "a2", user: "antonio.cuccina", img: "img/antonio_02_gift.jpg", place: "Venedig", year: "1570er",
-    caption: "Ein kleines Geschenk für eine gute Freundin. Seide aus Lucca, nur das Beste. 😏 #geschäftlich",
+    caption: "Ein kleines Geschenk für eine gute Bekannte. Seide aus Lucca, nur das Beste. 😏 #geschäftlich",
     seals: 87, daggers: 1204,
     comments: [
       { u: "veronica.franco", t: "seal", x: "Passt perfekt, Tesoro 💋 Kann es kaum erwarten bis nächsten Sonntag 😘" },
-      { u: "zuanna.cuccina", t: "dagger", x: "WELCHE Freundin, Antonio?? „Geschäftlich unterwegs“, ja?" },
-      { u: "alvise.cuccina", t: "dagger", x: "Bruder ... das sieht ganz Venedig." },
+      { u: "zuanna.cuccina", t: "dagger", x: "WELCHE „Bekannte“, Antonio?? „Geschäftlich unterwegs“, ja?" },
+      { u: "alvise.cuccina", t: "dagger", x: "Oida... das sieht ganz Venedig." },
       { u: "fides.official", t: "dagger", x: "Ich stehe in eurem Familienbild. Nur zur Erinnerung. 😇" },
       { u: "inquisition_venezia", t: "dagger", x: "Ehebruch? Notiert. 📝", jump: true }
     ] },
@@ -152,11 +152,11 @@ window.POSTS = [
     caption: "Letztes Bild. Pinsel liegen, Kerze ist aus. Danke, Venedig. #1588",
     seals: 18200, daggers: 1,
     comments: [
-      { u: "zuanna.cuccina", t: "seal", x: "Ruhe in Farbe, Paolo." },
+      { u: "zuanna.cuccina", t: "seal", x: "Ruhe in Farben, Paolo." },
       { u: "alvise.cuccina", t: "seal", x: "Dein Patenkind und ich vermissen dich." },
       { u: "inquisition_venezia", t: "dagger", x: "Akte geschlossen." },
       { u: "veronica.franco", t: "seal", x: "Venedig wird blasser ohne dich." },
-      { u: "antonio.maria.cuccina", t: "seal", x: "Keine Sorge, auf eure Bilder passe ich gut auf. 😇", jump: true }
+      { u: "antonio.maria.cuccina", t: "seal", x: "Keine Sorge, auf deine Bilder passe ich gut auf. 😇", jump: true }
     ] },
   { id: "am1", user: "antonio.maria.cuccina", img: "img/antoniomaria_01_sold.jpg", place: "Palazzo Cuccina", year: "1640er",
     truth: "gold", story: "Antonio Maria Cuccina verkaufte den Zyklus an den Herzog von Modena, der Überlieferung nach für einen Adelstitel. 1746 kamen die Bilder nach Dresden, wo sie bis heute hängen.",
@@ -164,14 +164,14 @@ window.POSTS = [
     caption: "Endlich adelig ✅ Ein paar alte Bilder gegen einen Titel. Fairer Deal. #upgrade #venduto",
     seals: 14, daggers: 9800,
     comments: [
-      { u: "girolamo.cuccina", t: "dagger", dead: true, x: "14 Jahre Grundstücke gekauft. Und DU verkaufst die Bilder?!" },
+      { u: "girolamo.cuccina", t: "dagger", dead: true, x: "14 Jahre Grundstücke gekauft. Und DU verkaufst die Bilder?! 😡" },
       { u: "zuanna.cuccina", t: "dagger", dead: true, x: "Mein Kleid hängt jetzt in Modena. Danke für nichts." },
       { u: "paolo.veronese", t: "seal", dead: true, x: "Wenigstens werden sie noch angeschaut." },
       { u: "duca.di.modena", t: "seal", x: "Schmücken jetzt meinen Palast. 😌" },
       { u: "familia.cuccina", t: "dagger", x: "Dieses Konto wird in Kürze stillgelegt.", jump: true }
     ] },
   { id: "fam1", user: "familia.cuccina", img: "img/familia_01_account-closed.jpg", place: "Venedig", year: "1748",
-    truth: "gold", story: "1748 starb die Familie Cuccina aus, ihr Palazzo ging an die Familie Tiepolo. Heute heißt er Palazzo Papadopoli.",
+    truth: "gold", story: "1748 endete die Blutlinie der Familie Cuccina, ihr Palazzo ging an die Familie Tiepolo. Heute heißt er Palazzo Papadopoli.",
     source: "Informationsblatt Cuccina-Zyklus, Gemäldegalerie Alte Meister Dresden, 2017",
     caption: "Dieses Konto wurde 1748 stillgelegt.",
     seals: 0, daggers: 0, comments: [], closed: true },
@@ -180,11 +180,11 @@ window.POSTS = [
     caption: "Gestern Abend: frisches Brot und eine Coppa Wein. Mehr braucht es nicht. #bescheiden #dolcevita",
     seals: 1204, daggers: 12,
     comments: [
-      { u: "caritas.official", t: "seal", x: "Bescheidenheit steht dir!" },
-      { u: "francesco.dimutti", t: "seal", x: "Brot?? Ich hab dir doch Rebhühner geschickt, Tochter 😅" },
-      { u: "paolo.veronese", t: "seal", x: "Dieses Licht auf dem Wein ... darf ich das malen?" },
-      { u: "la.balia", t: "dagger", x: "Und die Reste kriegt wieder die Amme." },
-      { u: "antonio.cuccina", t: "seal", x: "Tut mir leid, dass ich nicht da war ... geschäftlich unterwegs." }
+      { u: "caritas.official", t: "seal", x: "Bescheidenheit steht dir! 😘" },
+      { u: "francesco.dimutti", t: "seal", x: "Brot?? Ich hab dir doch Rebhühner geschickt, Tochter. 😅" },
+      { u: "paolo.veronese", t: "seal", x: "Dieses Licht auf dem Wein... darf ich das malen?" },
+      { u: "la.balia", t: "dagger", x: "Und die Reste bekommt wieder die Amme." },
+      { u: "antonio.cuccina", t: "seal", x: "Tut mir leid, dass ich nicht da war... geschäftlich unterwegs." }
     ] },
   { id: "inq2", user: "inquisition_venezia", img: "img/inquisition_02_record-1573.jpg", place: "Sant'Uffizio, Venedig", year: "1573",
     truth: "gold", story: "Am 18. Juli 1573 musste Veronese sein „Abendmahl“ vor der Inquisition verteidigen: Narren, Hunde, Betrunkene. Statt zu übermalen, gab er dem Bild einfach einen neuen Titel.",
@@ -194,9 +194,9 @@ window.POSTS = [
     comments: [
       { u: "paolo.veronese", t: "dagger", x: "Dann heißt es halt „Gastmahl im Hause des Levi“. Zufrieden?" },
       { u: "veronica.franco", t: "dagger", x: "Lasst den Mann malen. 🙄" },
-      { u: "antonio.cuccina", t: "seal", x: "@paolo.veronese Wir stehen hinter dir, Digga." },
-      { u: "fides.official", t: "dagger", x: "Der Hund bleibt. Ich hab nachgefragt." },
-      { u: "zuanna.cuccina", t: "dagger", x: "Ihr schon wieder." }
+      { u: "antonio.cuccina", t: "dagger", x: "@paolo.veronese Wir stehen hinter dir, Digga." },
+      { u: "fides.official", t: "dagger", x: "Der Hund bleibt. Anweisung von oben... 💯" },
+      { u: "zuanna.cuccina", t: "dagger", x: "Ihr wieder... 🤦‍♀️" }
     ] }
 ];
 

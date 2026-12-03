@@ -19,11 +19,11 @@ Die Anwendung ist **rein virtuell**: eine Web-Oberfläche auf einem Screen im Mu
 
 - **Name:** @familia.cuccina ... mit Betonung auf dem @. Inquisition, Kunstadel und venezianische Patrizier auf Social Media.
 - **Ton:** so frech und „spicy“ wie möglich. Hashtags ausdrücklich erwünscht.
-- **Sprache:** heutige Umgangssprache in Maßen. „gonna“ und „bro“ gehen, „bruh“ und „finna“ nicht. Grammatik ist immer korrekt (etwas basiert *auf* etwas, nicht „off of“).
+- **Sprache:** Deutsch mit heutiger Umgangssprache in Maßen: „Digga“, „Deine Mudda“, „Yo!“, „Oida“, „Bruder“. Englische Einsprengsel nur gezielt als Gag („You're welcome!“, „I can haz?“). Grammatik ist immer korrekt. Keine Gedankenstriche, Pausen werden mit „...“ gesetzt.
 - **Story:** Aufstieg und Fall der Familie ist die Haupthandlung (Palazzo am Canal Grande ... Auftrag an Veronese ... Verkauf der Bilder für einen Adelstitel ... 1748 ausgestorben). Das erfundene Familiendrama (Affären, übermalte Kinder, Erbstreit) läuft als Nebenhandlung und befeuert den Fall.
 - **Tote kommentieren weiter** ✝ ... z. B. Girolamo unter dem Verkaufspost seines Nachfahren. Kommentare aus dem Jenseits bekommen ein kleines ✝ am Namen.
 - **Prominenz der Zeit:** echte Berühmtheiten mischen mit, z. B. **@veronica.franco**, Kurtisane und Dichterin in Venedig (Affäre mit Antonio ist erfunden).
-- **Look:** kein Instagram-Klon, sondern eine Version von 1571 ... Pergament, Tinte, **Wachssiegel 🔴 statt Likes**. Das Gegenstück für negative Kommentare ist noch offen (Ideen: gebrochenes schwarzes Siegel, Stilett, Daumenbiss).
+- **Look:** kein Instagram-Klon, sondern eine Version von 1571 ... Pergament, Tinte, **Wachssiegel 🔴 statt Likes**. Das Gegenstück für negative Kommentare ist ein **Stilett 🗡️**.
 - **Schrift:** Captions und Kommentare wirken frisch mit der Feder handgeschrieben (Kanzleischrift / Cancelleresca). Lesbarkeit beachten: Namen und Navigation in einer klaren Antiqua, z. B. EB Garamond.
 - **Bilder:** keine Fotos, sondern Zeichnungen von Ereignissen. Die Bandbreite reicht von schlichter Linienkunst bis zu Kohle mit voller Schraffur und Textur (das Smartphone der Zeit).
 - **Inhalte:** aus dem Gemälde stammen nur die Figuren und ihre Hintergründe. Die Social Story ist erfunden und lose an echte Ereignisse angelehnt.
@@ -53,8 +53,8 @@ Die Anwendung ist **rein virtuell**: eine Web-Oberfläche auf einem Screen im Mu
 - Jeder **@Name** in einem Kommentar ist klickbar und führt zum Profil dieser Person.
 - **Posts und Kommentare erzählen die Geschichte historisch.** Auch Alltägliches ist erlaubt (z. B. was die Mutter gestern gegessen hat: Steak oder doch nur Brot und ein Krug Wein), solange es in die Zeit passt und etwas über Stand, Reichtum oder Alltag verrät.
 - **Der Ton zeigt die Beziehung:**
-  - ❤️ steht für **positive Kommentare** ... Lob, Zuneigung, Schwärmerei
-  - 🔥 steht für **negative Kommentare** ... Spott, Kritik, Neid („beefy“)
+  - 🔴 **Wachssiegel** steht für **positive Kommentare** ... Lob, Zuneigung, Schwärmerei
+  - 🗡️ **Stilett** steht für **negative Kommentare** ... Spott, Kritik, Neid („beefy“)
   - Das sind keine bloßen Likes oder Daumen runter, sondern echte Kommentare im Ton der Beziehung.
 - Jeder Post trägt Ort und Jahr (z. B. „Venedig, 1571“), damit man sich zeitlich orientieren kann, egal wo man einsteigt.
 
@@ -86,7 +86,11 @@ Profil der Person (Bio, Highlights, 5 Posts chronologisch)
 
 **Durch die Geschichte scrollen:** Jedes Profil läuft chronologisch. Wer durch einen Feed scrollt, scrollt durch die Zeit ... vom Grundstückskauf am Canal Grande über den Auftrag an Veronese bis zum Verkauf der Bilder nach Modena. Jeder Sprung über einen @Namen zeigt dieselbe Zeit aus einem anderen Blickwinkel. So entsteht die Familiengeschichte Stück für Stück beim Erkunden des Netzwerks.
 
-**Zurück:** Ein Home-Button führt jederzeit zurück zum Grid.
+**Zeitleiste:** Zwischen Bild und Kommentaren (am Handy unter dem Bild) läuft eine dünne Leiste von 1540 bis 1748. Ein Punkt pro Jahr, der aktuelle Post leuchtet Cochenille-Rot. Lange stille Phasen sind gepunktet. So weiß man immer, wo man in der Geschichte steht.
+
+**Zurück ins Gemälde:** Das runde Profilbild dreht sich alle 5 Sekunden wie eine Münze, auf der Rückseite erscheint das Gesicht der Person im Gemälde. Antippen öffnet das echte Gemälde mit der Person im Spotlight, alles andere ist abgedunkelt. Weitere Figuren sind antippbar und führen zu ihren Profilen. Wer nicht im Bild ist, bekommt einen Spruch („Nicht im Bild. Natürlich nicht.“).
+
+**Zurück:** Ein Home-Button führt jederzeit zurück zum Grid, Esc oder der Zurück-Pfeil einen Schritt zurück.
 
 ---
 
@@ -116,9 +120,9 @@ Ein QR-Code neben dem Gemälde öffnet die Web-App auf dem eigenen Smartphone. H
 | Jeder erkundet im eigenen Tempo | Braucht mobile Daten oder Museums-WLAN |
 | Zum Mitnehmen: weiterlesen nach dem Besuch | |
 
-**Gegenmittel gegen den Handy-Blick:** „Schau mal genau hin“-Hinweise in Posts führen zurück zu Details im Gemälde.
+**Gegenmittel gegen den Handy-Blick:** Die Münze im Profil führt zurück ins Gemälde und zeigt, wo die Person steht (siehe Abschnitt 4).
 
-**Prototyp:** klickbarer Mobile-Prototyp in Figma.
+**Prototyp:** umgesetzt als echte Web-App statt Figma-Klickstrecke (siehe Abschnitt 13).
 
 ### Kombination
 
@@ -177,78 +181,105 @@ Der Bösewicht im Netzwerk. Kalter Behördenton, alles als Protokoll, keine Nett
 
 ---
 
-## 8. Beispielinhalte (auch auf dem Board, Spalte 4)
+## 8. Beispielinhalte (Stand Prototyp)
 
-### @zuanna.cuccina ... „Gestern Abend“ (Venedig, Palazzo Cuccina, 1571)
+Die ersten Entwürfe stehen auf dem Board in Spalte 4. Hier die überarbeiteten Fassungen, wie sie im Prototyp laufen. 🔴 = Siegel (Zustimmung), 🗡️ = Stilett (Ablehnung), ✝ = Kommentar aus dem Jenseits, ➜ = Sprung im Klickpfad.
 
-> *[Zeichnung mit Schraffur: Ein Laib Brot und eine Coppa Rotwein auf dem Tisch, Kerzenlicht]*
-> 🔴 1.204 Siegel
+### @zuanna.cuccina ... „Gestern Abend“ (Palazzo Cuccina, 1570er)
+
+> *[Kupferstich mit Schraffur: ein Laib Brot, eine Coppa Rotwein und eine Kerze auf dem Tisch]*
+> 🔴 1.204 Siegel · 🗡️ 12 Stilette
 > **Caption:** Gestern Abend: frisches Brot und eine Coppa Wein. Mehr braucht es nicht. #bescheiden #dolcevita
 
-- ❤️ **@caritas.official:** Bescheidenheit steht dir!
-- ❤️ **@francesco.dimutti:** Brot?? Ich hab dir doch Rebhühner geschickt, Tochter 😅
-- ❤️ **@paolo.veronese:** Dieses Licht auf dem Wein ... darf ich das malen?
-- 🔥 **@la.balia:** Und die Reste kriegt wieder die Amme.
-- ❤️ **@antonio.cuccina:** Tut mir leid, dass ich nicht da war ... geschäftlich unterwegs.
+- 🔴 **@caritas.official:** Bescheidenheit steht dir! 😘
+- 🔴 **@francesco.dimutti:** Brot?? Ich hab dir doch Rebhühner geschickt, Tochter. 😅
+- 🔴 **@paolo.veronese:** Dieses Licht auf dem Wein... darf ich das malen?
+- 🗡️ **@la.balia:** Und die Reste bekommt wieder die Amme.
+- 🔴 **@antonio.cuccina:** Tut mir leid, dass ich nicht da war... geschäftlich unterwegs.
 
-### @antonio.cuccina ... „Geschenk“ (Venedig, 1571)
+### @antonio.cuccina ... „Geschenk“ (Venedig, 1570er)
 
-> *[Linienzeichnung: Ein Seidenhemd mit feiner Spitze, sorgfältig gefaltet]*
-> 🔴 87 Siegel
-> **Caption:** Ein kleines Geschenk für eine gute Freundin. Seide aus Lucca, nur das Beste. 😏 #geschäftlich
+> *[Linienzeichnung: ein Seidenhemd mit feiner Spitze, sorgfältig gefaltet]*
+> 🔴 87 Siegel · 🗡️ 1.204 Stilette
+> **Caption:** Ein kleines Geschenk für eine gute Bekannte. Seide aus Lucca, nur das Beste. 😏 #geschäftlich
 
-- ❤️ **@veronica.franco:** Passt perfekt, Tesoro 💋 Kann es kaum erwarten bis nächsten Sonntag 😘
-- 🔥 **@zuanna.cuccina:** WELCHE Freundin, Antonio?? „Geschäftlich unterwegs“, ja?
-- 🔥 **@alvise.cuccina:** Bruder ... das sieht ganz Venedig.
-- 🔥 **@fides.official:** Ich stehe in eurem Familienbild. Nur zur Erinnerung. 😇
-- ❤️ **@paolo.veronese:** Schöner Faltenwurf. Rein künstlerisch betrachtet.
+- 🔴 **@veronica.franco:** Passt perfekt, Tesoro 💋 Kann es kaum erwarten bis nächsten Sonntag 😘
+- 🗡️ **@zuanna.cuccina:** WELCHE „Bekannte“, Antonio?? „Geschäftlich unterwegs“, ja?
+- 🗡️ **@alvise.cuccina:** Oida... das sieht ganz Venedig.
+- 🗡️ **@fides.official:** Ich stehe in eurem Familienbild. Nur zur Erinnerung. 😇
+- 🗡️ **@inquisition_venezia:** Ehebruch? Notiert. 📝 ➜
 
 ### @paolo.veronese ... „Planänderung“ (Atelier, Venedig, um 1571)
 
-> *[Kohlezeichnung mit dichter Schraffur: Eine schwere, eisenbeschlagene Holztür mit großem Vorhängeschloss in einem dunklen, modrigen Kellergewölbe]*
-> 🔴 3.580 Siegel
+> *[Kohlezeichnung mit dichter Schraffur: eine schwere, eisenbeschlagene Kellertür mit Vorhängeschloss]*
+> 🔴 3.580 Siegel · 🗡️ 420 Stilette
 > **Caption:** Kleine Planänderung beim Cuccina-Auftrag. Manchmal muss ein Kind weichen, damit die Komposition atmet. Keine Sorge, es ist jetzt an einem ... ruhigen Ort. #behindthescenes #übermalt
 
-- 🔥 **@zuanna.cuccina:** Moment ... WELCHES Kind?? 😳
-- ❤️ **@fides.official:** Und meinen Kopf hast du auch geradegerückt, danke 🙏
-- ❤️ **@alvise.cuccina:** Meister, du machst das schon ❤️
-- 🔥 **@inquisition_venezia:** Wir behalten deine Bilder im Auge.
-- 🔥 **@paolo.veronese:** @inquisition_venezia schon wieder ihr 🙄
+- 🔴 **@fides.official:** Und meinen Kopf hast du auch geradegerückt, danke 🙏
+- 🔴 **@alvise.cuccina:** Meister, du machst das schon ❤️
+- 🗡️ **@inquisition_venezia:** Wir behalten deine Bilder im Auge.
+- 🗡️ **@paolo.veronese:** @inquisition_venezia, hat jemand die 0 gewählt? 🙄
+- 🗡️ **@zuanna.cuccina:** Moment... hab ich mich schon wieder verzählt?? 😳😱 ➜
 
-### @antonio.maria.cuccina ... „Neuer Titel“ (Idee, noch nicht auf dem Board)
+### @zuanna.cuccina ... „Familienbild fertig“ (Palazzo Cuccina, um 1571)
 
-> **Caption:** Endlich adelig ✅ Ein paar alte Bilder gegen einen Titel, fairer Deal. #upgrade
+> *[Zeichnung: Veronese zeigt auf das fertige Familienbild, Zuannas rotes Kleid als einziger Farbfleck]*
+> 🔴 2.310 Siegel · 🗡️ 58 Stilette
+> **Caption:** Unser Familienbild ist fertig 🖼️ Vier Meter Cuccina, gemalt vom Meister persönlich. #veronese #familygoals
 
-- ❤️ **@duca.di.modena:** Danke für die Bilder, schmücken jetzt meinen Palast 😌
-- 🔥 **@girolamo.cuccina ✝:** 14 Jahre Grundstücke gekauft. Und DU verkaufst die Bilder?!
-- 🔥 **@zuanna.cuccina ✝:** Mein Kleid hängt jetzt in Modena. Danke für nichts.
-- ❤️ **@paolo.veronese ✝:** Wenigstens werden sie noch angeschaut.
-- ❤️ **@gemaeldegalerie.dresden:** Wir sehen uns 1746 😉 **(prüfen)**
+- 🔴 **@fides.official:** Ich steh in der Mitte. Die nächste Runde geht auf mich! 😎
+- 🗡️ **@zuanna.cuccina:** Hab nachgezählt, @paolo.veronese. Da fehlt eins... 😤
+- 🔴 **@veronica.franco:** Schönes Kleid, Signora. Ihr Mann hat Geschmack... das weiß ich aus erster Hand. 💋 ➜
+- 🗡️ **@zuanna.cuccina:** @veronica.franco, was soll das heißen, du Kurtisane?! 😡 / Anwalt ist eingeschaltet! 📜
+- 🔴 **@veronica.franco:** @zuanna.cuccina, und stolz drauf... 💋
+
+### @antonio.maria.cuccina ... „Endlich adelig“ (Palazzo Cuccina, 1640er)
+
+> *[Zeichnung: leere Wand mit hellen Flecken, wo die Bilder hingen, ein Schild „VENDUTO“]*
+> 🔴 14 Siegel · 🗡️ 9.800 Stilette
+> **Caption:** Endlich adelig ✅ Ein paar alte Bilder gegen einen Titel. Fairer Deal. #upgrade #venduto
+
+- 🗡️ **@girolamo.cuccina ✝:** 14 Jahre Grundstücke gekauft. Und DU verkaufst die Bilder?! 😡
+- 🗡️ **@zuanna.cuccina ✝:** Mein Kleid hängt jetzt in Modena. Danke für nichts.
+- 🔴 **@paolo.veronese ✝:** Wenigstens werden sie noch angeschaut.
+- 🔴 **@duca.di.modena:** Schmücken jetzt meinen Palast. 😌
+- 🗡️ **@familia.cuccina:** Dieses Konto wird in Kürze stillgelegt. ➜
 
 ---
 
 ## 9. UI- und Designelemente
 
-- **Instagram-Muster als Version von 1571:** Grid, Post-Ansicht, Kommentare, Profilkopf mit Bio, Follower, Story-Highlights ... alles auf Pergament und in Tinte
-- **Wachssiegel 🔴 statt Likes**
+- **Instagram-Muster als Version von 1571:** Explore-Grid, Post-Ansicht, Kommentare, Profilkopf mit Bio, Gefolge und Siegeln ... alles auf Pergament und in Tinte
+- **Wachssiegel 🔴 statt Likes, Stilett 🗡️ für Ablehnung**
 - **Zeichnungen statt Fotos:** Linienkunst bis Kohle mit Schraffur
-- **Follower-Zahlen als Statussymbol:** reich = viele Follower
-- **Verifizierter Haken:** Antonio Maria bekommt ihn erst nach dem Kauf des Adelstitels
-- **Story-Highlights pro Profil:** z. B. „Palazzo“, „Cochenille-Business“, „Unser Bild“
-- **Datums- und Ortszeile:** an jedem Post („Venedig, 1571“)
+- **Schriften:** IM Fell English für Titel, EB Garamond für Text, Caveat als Handschrift in den Kommentaren (alle lokal eingebunden, funktioniert offline)
+- **Gefolge-Zahlen als Statussymbol:** reich = viel Gefolge
+- **Verifizierter Haken:** für echte Berühmtheiten (Veronese, Veronica Franco)
+- **Datums- und Ortszeile:** an jedem Post („Rialto, Venedig · 1560er“)
+- **Zeitleiste 1540 bis 1748** in jedem Post
+- **Wahrheits-Rahmen und Cartellino** (siehe Abschnitt 10)
+- **Münz-Profilbild mit Spotlight im Gemälde** (siehe Abschnitt 4)
 - **Zoom-Animation:** vom Grid in den Post
-- **Visueller Stil:** vertraute Social-Media-Struktur im Look von 1571, Akzentfarben aus dem Gemälde (Cochenille-Rot, Ultramarin)
-- **Bedienung:** Touchscreen im Museum, große Touch-Flächen, Home-Button immer sichtbar, Auto-Reset nach Inaktivität
+- **Kommentare aus dem Jenseits:** ✝ am Namen, leicht verblasst
+- **Visueller Stil:** vertraute Social-Media-Struktur im Look von 1571, Akzentfarben aus dem Gemälde (Cochenille-Rot, Gold)
+- **Bedienung:** eigenes Handy per QR-Code (Variante 2), große Touch-Flächen, Home-Button immer sichtbar
 
 ---
 
 ## 10. Fakten und Fiktion
 
-Der Feed mischt belegte Fakten mit erfundenem Alltag und Dialog. Das sollte für Besucher erkennbar bleiben:
+Der Feed mischt belegte Fakten mit erfundenem Alltag und Dialog. Damit Besucher dem Museum weiter vertrauen können, ist das sichtbar markiert:
 
-- **Fakten** (z. B. Cochenille-Monopol, Patenschaft 1572, Inquisition 1573, Verkauf an Modena) stehen in Captions und tragen Jahr und Ort.
-- **Fiktion** (Alltag, Tonfall, Streit) ist bewusst überzeichnet.
-- **Idee:** ein kleines „📜 Fakt“-Badge an Posts mit belegtem Inhalt. Ein Tap öffnet eine kurze Quelle oder Erklärung.
+| Rahmen | Bedeutung | Beispiele |
+|---|---|---|
+| 🟨 **Gold** | historisch belegt | übermaltes Kind, Familienbild um 1571, Verhör Veronese 1573, Terze rime 1575, Prozess gegen Veronica Franco 1580, Veroneses Tod 1588, Verkauf nach Modena, 1748 |
+| ⬜ **Silber** | frei nach der Geschichte | Palazzo am Canal Grande, Cochenille-Ladung |
+| ▫️ **Grau (blass)** | frei erfunden | Brot und Wein, Seidenhemd für Veronica |
+
+- **Cartellino:** Unter gold und silber gerahmten Posts hängt ein kleines Pergament-Schild („📜 Historisch belegt“ bzw. „📜 Frei nach der Geschichte“). Antippen öffnet ein Popup mit **zwei Sätzen Hintergrund und Quelle**, kein Link nach außen.
+- **Legende** unter dem Grid erklärt die drei Rahmen.
+- **Fiktion** (Alltag, Tonfall, Streit, die Affäre) ist bewusst überzeichnet.
+- **Noch zu prüfen:** 1748 (Ende der Blutlinie, Palazzo an die Familie Tiepolo), Verkauf an Modena für einen Adelstitel, Quellenangaben der Cartellini (Rosenthal 1992, Ridolfi 1648, Verhörprotokoll vom 18. Juli 1573).
 
 ---
 
@@ -266,10 +297,10 @@ Vollständig: 8 Profile × 5 Posts × 5 Kommentare = **200 Kommentare**. Für de
 
 ## 12. Offene Fragen
 
-- Figma-Prototyp oder Wireframes in Miro?
-- Welche Fakten mit **(prüfen)** müssen wir noch absichern?
-- Wie viel Fiktion ist für den Kurs in Ordnung?
-- Dürfen Bildausschnitte des Gemäldes als Post-Bilder verwendet werden (Rechte der Gemäldegalerie)?
+- ~~Figma-Prototyp oder Wireframes in Miro?~~ Entschieden: echte Web-App
+- Welche Fakten mit **(prüfen)** müssen wir noch absichern? (Liste in Abschnitt 10)
+- ~~Wie viel Fiktion ist für den Kurs in Ordnung?~~ Gelöst über die Wahrheits-Rahmen
+- ~~Dürfen Bildausschnitte des Gemäldes verwendet werden?~~ Das Gemälde ist gemeinfrei (Google Art Project via Wikimedia Commons). Post-Bilder sind eigene, KI-unterstützte Zeichnungen.
 - Wie lang soll eine durchschnittliche Nutzung dauern (Ziel z. B. 3 bis 5 Minuten)?
 
 ---
@@ -284,8 +315,8 @@ Vollständig: 8 Profile × 5 Posts × 5 Kommentare = **200 Kommentare**. Für de
 - **UX-Methode:** Rapid / High-Fidelity Prototyping
 - **Variante:** Variante 2 ... Web-App per QR-Code
 - **Format:** Bildschirmgröße 16:9 (Tablet quer bzw. Desktop), responsiv auch fürs Smartphone
-- **Sprache:** Deutsch. Umgangssprache: „Digga“, „Deine Mudda“, „Yo!“ (statt englischer Einsprengsel)
-- **Bilder:** generierte Zeichnungen (Linienkunst bis Kohle mit Schraffur), wie die ersten drei Beispiel-Posts
+- **Sprache:** Deutsch. Umgangssprache: „Digga“, „Deine Mudda“, „Yo!“, „Oida“, „Bruder“, Englisch nur gezielt als Gag
+- **Bilder:** generierte und mit Gemini überarbeitete Zeichnungen (Linienkunst bis Kohle mit Schraffur), 13 Stück
 - **Ablauf im Video:** frei durchklicken, auf jedem Screen ca. 30 Sekunden verweilen
 
 **Cast**
@@ -293,46 +324,41 @@ Vollständig: 8 Profile × 5 Posts × 5 Kommentare = **200 Kommentare**. Für de
 | Profil | Rolle | Posts |
 |---|---|---|
 | @zuanna.cuccina | Hauptfigur | 3 |
-| @antonio.cuccina | Hauptfigur | 3 |
-| @paolo.veronese | Hauptfigur | 3 |
-| @veronica.franco | Nebenfigur | 1 bis 2 |
-| @inquisition_venezia | Nebenfigur | 1 bis 2 |
-| @antonio.maria.cuccina | Nebenfigur (Verkauf, Kommentare aus dem Jenseits ✝) | 1 bis 2 |
+| @antonio.cuccina | Hauptfigur | 2 |
+| @paolo.veronese | Hauptfigur | 2 |
+| @veronica.franco | Nebenfigur | 2 |
+| @inquisition_venezia | Nebenfigur | 2 |
+| @antonio.maria.cuccina | Nebenfigur (Verkauf, Kommentare aus dem Jenseits ✝) | 1 |
+| @familia.cuccina | Familienkonto (stillgelegt 1748) | 1 |
 
-Insgesamt ca. 12 bis 15 Posts, davon 9 zufällig im Start-Grid.
+Dazu 8 Archiv-Profile ohne eigene Posts (Girolamo, Alvise, Francesco di Mutti, die Amme, Fides, Caritas, ein Rivale, der Herzog von Modena). Insgesamt 13 Posts, davon 9 zufällig im Start-Grid.
 
 ---
 
 ## 14. Klickpfad fürs Video (4 Akte, ca. 3:15 Min.)
 
-**Timing:** 11 Posts × ca. 15 Sek. lesen + 10 Übergänge × ca. 3 Sek. (Post → Profil → Post) ≈ 3:15 Min.
+**Timing:** 11 Posts × ca. 15 Sek. lesen + 10 Übergänge × ca. 3 Sek. (Post → Profil → Post) ≈ 3:15 Min. **Finale:** auf einem Profil warten, bis die Münze sich dreht, antippen → Spotlight im Gemälde.
 
-Ablauf pro Station: Post lesen → Kommentar mit @Name antippen → Profil → Post antippen. ➜ = Sprung-Kommentar.
+Ablauf pro Station: Post lesen → Kommentar mit @Name antippen → Profil → Post antippen. ➜ = Sprung-Kommentar. Rahmen: 🟨 Gold = belegt, ⬜ Silber = frei nach der Geschichte, ▫️ Grau = erfunden.
 
-### Akt 1 · Aufstieg
-| # | Station | Bild | ➜ Sprung |
-|---|---|---|---|
-| 0 | Start-Grid | 9 zufällige Posts | Zuannas Post antippen |
-| 1 | @zuanna.cuccina · „Neues Zuhause 🏛️“ | zuanna_01_new-home | 🔴 @antonio.cuccina: „Mein Palazzo, meine Frau, mein Kanal. 😎“ |
-| 2 | @antonio.cuccina · „Ladung angekommen 🚢“ | antonio_01_shipment | 🔴 @paolo.veronese: „Das teuerste Rot der Welt. Ich nehm alles.“ |
-
-### Akt 2 · Höhepunkt
-| 3 | @paolo.veronese · „Planänderung“ | Kellertür | 🧤 @zuanna.cuccina: „Moment ... WELCHES Kind?? 😳“ |
-|---|---|---|---|
-| 4 | @zuanna.cuccina · „Familienbild fertig 🖼️“ | zuanna_03_family-portrait | 🔴 @veronica.franco: „Schönes Kleid, Signora. Ihr Mann hat Geschmack ... das weiß ich aus erster Hand. 💋“ ← Auftritt der Kurtisane |
-
-### Akt 3 · Risse (die Affäre eskaliert)
-| 5 | @veronica.franco · „Terze rime 📜“ (1575 **(prüfen)**) | veronica_01_poetry-book | 🔴 @antonio.cuccina: „Lese ich heute Nacht. Rein literarisch.“ |
-|---|---|---|---|
-| 6 | @antonio.cuccina · „Geschenk“ (Seidenhemd) | Seidenhemd | 🧤 @inquisition_venezia: „Ehebruch? Notiert. 📝“ (dazu Veronica: „Passt perfekt, Tesoro 💋 Kann es kaum erwarten bis nächsten Sonntag 😘“, Zuanna: „WELCHE Freundin, Antonio??“) |
-| 7 | @inquisition_venezia · „Vorladung: Signora Veronica Franco“ (1580 **(prüfen)**) | inquisition_01_summons-1580 | 🧤 @veronica.franco: „Ich komme. Und ich gehe auch wieder. 💅“ |
-| 8 | @veronica.franco · „Freigesprochen 💅“ | veronica_02_acquitted | 🔴 @paolo.veronese: „Glückwunsch! Ich hatte 1573 weniger Glück. 🙄“ |
-
-### Akt 4 · Fall
-| 9 | @paolo.veronese · „Letztes Bild“ (1588 **(prüfen)**) | veronese_02_last-painting | 🔴 @antonio.maria.cuccina: „Keine Sorge, auf eure Bilder passe ich gut auf. 😇“ |
-|---|---|---|---|
-| 10 | @antonio.maria.cuccina · „Endlich adelig ✅“ | antoniomaria_01_sold | 🧤 @familia.cuccina: „Dieses Konto wird in Kürze stillgelegt.“ |
-| 11 | @familia.cuccina · „Dieses Konto wurde 1748 stillgelegt.“ | familia_01_account-closed | Ende |
+| # | Station | Bild | Rahmen | ➜ Sprung |
+|---|---|---|---|---|
+| 0 | Start-Grid | 9 zufällige Posts (Zuannas „Neues Zuhause“ ist immer dabei) | | Zuannas Post antippen |
+| | **Akt 1 · Aufstieg** | | | |
+| 1 | @zuanna.cuccina · „Neues Zuhause 🏛️“ (1560er) | zuanna_01_new-home | ⬜ Silber | 🔴 @antonio.cuccina: „Mein Palazzo, mein Kanal, meine Frau, mein Block...! 🎤“ |
+| 2 | @antonio.cuccina · „Ladung angekommen 🚢“ (1560er) | antonio_01_shipment | ⬜ Silber | 🔴 @paolo.veronese: „Das teuerste Rot der Welt. I can haz? 🥹“ |
+| | **Akt 2 · Höhepunkt** | | | |
+| 3 | @paolo.veronese · „Planänderung“ (um 1571) | veronese_01_change-of-plans | 🟨 Gold | 🗡️ @zuanna.cuccina: „Moment... hab ich mich schon wieder verzählt?? 😳😱“ |
+| 4 | @zuanna.cuccina · „Familienbild fertig 🖼️“ (um 1571) | zuanna_03_family-portrait | 🟨 Gold | 🔴 @veronica.franco: „Schönes Kleid, Signora. Ihr Mann hat Geschmack... das weiß ich aus erster Hand. 💋“ ← Auftritt der Kurtisane (danach: „du Kurtisane?!“ ... „und stolz drauf... 💋“) |
+| | **Akt 3 · Risse (die Affäre eskaliert)** | | | |
+| 5 | @veronica.franco · „Terze rime 📜“ (1575) | veronica_01_poetry-book | 🟨 Gold | 🔴 @antonio.cuccina: „Lese ich heute Nacht. Rein literarisch.“ |
+| 6 | @antonio.cuccina · „Geschenk“ (1570er) | antonio_02_gift | ▫️ Grau | 🗡️ @inquisition_venezia: „Ehebruch? Notiert. 📝“ (dazu Veronica: „Passt perfekt, Tesoro 💋“, Zuanna: „WELCHE „Bekannte“, Antonio??“) |
+| 7 | @inquisition_venezia · „Vorladung: Signora Veronica Franco“ (1580) | inquisition_01_summons-1580 | 🟨 Gold | 🗡️ @veronica.franco: „Ich komme. Und ich gehe auch wieder. 💅“ |
+| 8 | @veronica.franco · „Freigesprochen 💅“ (1580) | veronica_02_acquitted | 🟨 Gold | 🔴 @paolo.veronese: „Glückwunsch! Ich hatte 1573 weniger Glück. 🙄“ |
+| | **Akt 4 · Fall** | | | |
+| 9 | @paolo.veronese · „Letztes Bild“ (1588) | veronese_02_last-painting | 🟨 Gold | 🔴 @antonio.maria.cuccina: „Keine Sorge, auf deine Bilder passe ich gut auf. 😇“ |
+| 10 | @antonio.maria.cuccina · „Endlich adelig ✅“ (1640er) | antoniomaria_01_sold | 🟨 Gold | 🗡️ @familia.cuccina: „Dieses Konto wird in Kürze stillgelegt.“ |
+| 11 | @familia.cuccina · „Dieses Konto wurde 1748 stillgelegt.“ (1748) | familia_01_account-closed | 🟨 Gold | Ende |
 
 ### Abseits des Pfads (im Grid und in den Profilen entdeckbar)
 - @zuanna.cuccina · „Gestern Abend“ (Brot und Wein, Antonio „geschäftlich unterwegs“): versteckter Hinweis auf die Affäre
