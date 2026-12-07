@@ -73,8 +73,8 @@ window.POSTS = [
       { u: "francesco.dimutti", t: "seal", x: "Mein Monopol, mein Schwiegersohn, mein Stolz. 🤩" },
       { u: "mercante.rivale", t: "dagger", x: "Deine Mudda handelt mit Rost." },
       { u: "inquisition_venezia", t: "dagger", x: "Läuse aus der Neuen Welt. Wir prüfen das." },
-      { u: "zuanna.cuccina", t: "seal", x: "Yo! Daraus wird mein Kleid fürs Familienbild 💃" },
-      { u: "paolo.veronese", t: "seal", x: "Das teuerste Rot der Welt. I can haz? 🥹", jump: true }
+      { u: "zuanna.cuccina", t: "seal", x: "Yo! Daraus wird mein Kleid fürs Familienbild 💃", jump: true },
+      { u: "paolo.veronese", t: "seal", x: "Das teuerste Rot der Welt. I can haz? 🥹" }
     ] },
   { id: "v1", user: "paolo.veronese", img: "img/veronese_01_change-of-plans.jpg", place: "Atelier, Venedig", year: "um 1571",
     truth: "gold", story: "Infrarot und Röntgenbilder zeigen ein Kind vor Zuannas Rock, das sie ursprünglich umarmte. Veronese übermalte es mit dem Rot des Kleides und rückte auch den Kopf des Glaubens gerade.",

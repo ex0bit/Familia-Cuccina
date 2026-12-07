@@ -335,34 +335,32 @@ Dazu 8 Archiv-Profile ohne eigene Posts (Girolamo, Antonio, Francesco di Mutti, 
 
 ---
 
-## 14. Klickpfad fürs Video (4 Akte und Finale, ca. 3:30 Min.)
+## 14. Klickpfad fürs Video (4 Akte und Finale, 3:09 Min.)
 
-**Timing:** 11 Posts × ca. 15 Sek. lesen + 10 Übergänge × ca. 3 Sek. (Post → Profil → Post) + Finale ca. 15 Sek. ≈ 3:30 Min.
-
-Ablauf pro Station: Post lesen → Kommentar mit @Name antippen → Profil → Post antippen. ➜ = Sprung-Kommentar. Rahmen: 🟨 Gold = belegt, ⬜ Silber = frei nach der Geschichte, ▫️ Grau = erfunden. Der Film endet nicht im Feed, sondern im Gemälde.
+Der Screencast zeigt eine gekürzte Fassung des Klickpfads: 6 Posts, dazu Start-Grid, Familienprofil und Gemälde. Ablauf pro Station: Post lesen → Kommentar mit @Name antippen → Profil → Post antippen. ➜ = Sprung-Kommentar. Rahmen: 🟨 Gold = belegt, ⬜ Silber = frei nach der Geschichte, ▫️ Grau = erfunden. Der Film endet nicht im Feed, sondern im Gemälde.
 
 | # | Station | Bild | Rahmen | ➜ Sprung |
 |---|---|---|---|---|
 | 0 | Start-Grid | 9 zufällige Posts (Zuannas „Neues Zuhause“ ist immer dabei) | | Zuannas Post antippen |
 | | **Akt 1 · Aufstieg** | | | |
 | 1 | @zuanna.cuccina · „Neues Zuhause 🏛️“ (1560er) | zuanna_01_new-home | ⬜ Silber | 🔴 @alvise.cuccina: „Mein Palazzo, mein Kanal, meine Frau, mein Block...! 🎤“ |
-| 2 | @alvise.cuccina · „Ladung angekommen 🚢“ (1560er) | alvise_01_shipment | ⬜ Silber | 🔴 @paolo.veronese: „Das teuerste Rot der Welt. I can haz? 🥹“ |
+| 2 | @alvise.cuccina · „Ladung angekommen 🚢“ (1560er) | alvise_01_shipment | ⬜ Silber | 🔴 @zuanna.cuccina: „Yo! Daraus wird mein Kleid fürs Familienbild 💃“ |
 | | **Akt 2 · Höhepunkt** | | | |
-| 3 | @paolo.veronese · „Planänderung“ (um 1571) | veronese_01_change-of-plans | 🟨 Gold | 🗡️ @zuanna.cuccina: „Moment... hab ich mich schon wieder verzählt?? 😳😱“ |
-| 4 | @zuanna.cuccina · „Familienbild fertig 🖼️“ (um 1571) | zuanna_03_family-portrait | 🟨 Gold | 🔴 @veronica.franco: „Schönes Kleid, Signora. Ihr Mann hat Geschmack... das weiß ich aus erster Hand. 💋“ ← Auftritt der Kurtisane (danach: „du Kurtisane?!“ ... „und stolz drauf... sue me! 💋“) |
-| | **Akt 3 · Risse (die Affäre eskaliert)** | | | |
-| 5 | @veronica.franco · „Terze rime 📜“ (1575) | veronica_01_poetry-book | 🟨 Gold | 🔴 @alvise.cuccina: „Lese ich heute Nacht. Rein literarisch.“ |
-| 6 | @alvise.cuccina · „Geschenk“ (1570er) | alvise_02_gift | ▫️ Grau | 🗡️ @inquisition_venezia: „Ehebruch? Notiert. 📝“ (dazu Veronica: „Passt perfekt, Tesoro 💋“, Zuanna: „WELCHE „Bekannte“, Alvise??“) |
-| 7 | @inquisition_venezia · „Vorladung: Signora Veronica Franco“ (1580) | inquisition_01_summons-1580 | 🟨 Gold | 🗡️ @veronica.franco: „Ich komme. Und ich gehe auch wieder. 💅“ |
-| 8 | @veronica.franco · „Freigesprochen 💅“ (1580) | veronica_02_acquitted | 🟨 Gold | 🔴 @paolo.veronese: „Glückwunsch! Ich hatte 1573 weniger Glück. 🙄“ |
+| 3 | @zuanna.cuccina · „Familienbild fertig 🖼️“ (um 1571) | zuanna_03_family-portrait | 🟨 Gold | 🔴 @veronica.franco: „Schönes Kleid, Signora. Ihr Mann hat Geschmack... das weiß ich aus erster Hand. 💋“ ← Auftritt der Kurtisane (danach: „du Kurtisane?!“ ... „und stolz drauf... sue me! 💋“) |
+| | **Akt 3 · Risse** | | | |
+| 4 | @veronica.franco · „Freigesprochen 💅“ (1580) | veronica_02_acquitted | 🟨 Gold | 🔴 @paolo.veronese: „Glückwunsch! Ich hatte 1573 weniger Glück. 🙄“ (Veronica wurde 1580 von der Inquisition angeklagt; die Affäre mit Alvise ist erfunden) |
 | | **Akt 4 · Fall** | | | |
-| 9 | @paolo.veronese · „Letztes Bild“ (1588) | veronese_02_last-painting | 🟨 Gold | 🔴 @antonio.maria.cuccina: „Keine Sorge, auf deine Bilder passe ich gut auf. 😇“ |
-| 10 | @antonio.maria.cuccina · „Endlich adelig ✅“ (1640er) | antoniomaria_01_sold | 🟨 Gold | 🗡️ @familia.cuccina: „Dieses Konto wird in Kürze stillgelegt.“ |
-| 11 | @familia.cuccina · „Dieses Konto wurde 1748 stillgelegt.“ (1748) | familia_01_account-closed | 🟨 Gold | @familia.cuccina im Kopf des Posts antippen |
+| 5 | @paolo.veronese · „Letztes Bild“ (1588) | veronese_02_last-painting | 🟨 Gold | 🔴 @antonio.maria.cuccina: „Keine Sorge, auf deine Bilder passe ich gut auf. 😇“ |
+| 6 | @antonio.maria.cuccina · „Endlich adelig ✅“ (1640er) | antoniomaria_01_sold | 🟨 Gold | 🗡️ @familia.cuccina: „Dieses Konto wird in Kürze stillgelegt.“ |
 | | **Finale · zurück ins Bild** | | | |
-| 12 | Profil @familia.cuccina (Banner: „Dieses Konto wurde 1748 stillgelegt.“) | | | Warten, bis die Münze sich dreht (ca. 4 Sek.), dann antippen |
-| 13 | Gemälde mit Spotlight auf der ganzen Familie: „Die ganze Familie. Fast.“ | painting_veronese-cuccina | | Ende. Ein paar Sekunden stehen lassen. |
+| 7 | Profil @familia.cuccina (Banner: „Dieses Konto wurde 1748 stillgelegt.“) | | | Warten, bis die Münze sich dreht (ca. 4 Sek.), dann antippen |
+| 8 | Gemälde mit Spotlight auf der ganzen Familie: „Die ganze Familie. Fast.“ | painting_veronese-cuccina | | Ende |
+
+Screenshots aller Stationen: `docs/clickpath/` (auch im Miro-Board, Spalte 6).
 
 ### Abseits des Pfads (im Grid und in den Profilen entdeckbar)
+- @paolo.veronese · „Planänderung“ (um 1571, das übermalte Kind)
+- @veronica.franco · „Terze rime“ (1575) und @alvise.cuccina · „Geschenk“ (die Affäre)
+- @inquisition_venezia · „Vorladung: Signora Veronica Franco“ (1580) und „Protokoll: Signor Veronese“ (1573, sein „Abendmahl“ zeigt Narren, Hunde und Betrunkene)
 - @zuanna.cuccina · „Gestern Abend“ (Brot und Wein, Alvise „geschäftlich unterwegs“): versteckter Hinweis auf die Affäre
-- @inquisition_venezia · „Protokoll: Signor Veronese“ (1573, sein „Abendmahl“ zeigt Narren, Hunde und Betrunkene) · Bild: inquisition_02_record-1573
+- @familia.cuccina · „Dieses Konto wurde 1748 stillgelegt.“

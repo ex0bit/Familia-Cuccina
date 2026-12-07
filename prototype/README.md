@@ -18,8 +18,9 @@ Klickbarer Prototyp (Variante 2: Web-App per QR-Code) für die Projektarbeit26, 
 ## Lokal ansehen
 Im Ordner `prototype/`: `python3 -m http.server` und dann http://localhost:8000 öffnen.
 
-## Klickpfad fürs Video (ca. 3:30 Min.)
-Grid → Zuanna „Neues Zuhause“ → @alvise.cuccina → „Ladung“ → @paolo.veronese → „Planänderung“ → @zuanna.cuccina → „Familienbild“ → @veronica.franco → „Terze rime“ → @alvise.cuccina → „Geschenk“ → @inquisition_venezia → „Vorladung 1580“ → @veronica.franco → „Freigesprochen“ → @paolo.veronese → „Letztes Bild“ → @antonio.maria.cuccina → „Endlich adelig“ → @familia.cuccina → „stillgelegt 1748“ → @familia.cuccina (Profil) → Münze antippen → Gemälde: „Die ganze Familie. Fast.“
+## Klickpfad fürs Video (3:09 Min.)
+Grid → Zuanna „Neues Zuhause“ → @alvise.cuccina → „Ladung angekommen“ → @zuanna.cuccina → „Familienbild fertig“ → @veronica.franco → „Freigesprochen“ → @paolo.veronese → „Letztes Bild“ → @antonio.maria.cuccina → „Endlich adelig“ → @familia.cuccina (Profil) → Münze antippen → Gemälde: „Die ganze Familie. Fast.“
+Screenshots aller Stationen liegen in `docs/clickpath/`.
 Der Startpost von Zuanna ist immer im Grid.
 
 ## GitHub Pages
