@@ -15,9 +15,9 @@ window.PROFILES = {
     bio: "Mamma von acht. Rot steht mir. Tochter des Cochenille-Königs. 💃",
     followers: "4.211", color: "#a8162a"
   },
-  "antonio.cuccina": {
-    name: "Antonio Cuccina", role: "Kaufmann", years: "Venedig",
-    bio: "Wolle, Farbe, Familie. Meistens geschäftlich unterwegs. 😏",
+  "alvise.cuccina": {
+    name: "Alvise Cuccina", role: "Kaufmann", years: "Venedig",
+    bio: "Wolle, Farbe, Familie. Meistens geschäftlich unterwegs. 😏 Pate von Veroneses Tochter (1572).",
     followers: "3.580", color: "#4a2f1c"
   },
   "paolo.veronese": {
@@ -41,8 +41,8 @@ window.PROFILES = {
     followers: "311", color: "#6b5b3a"
   },
   // Archiv-Profile (nur Kommentare, keine eigenen Posts)
-  "girolamo.cuccina": { name: "Girolamo Cuccina", role: "Bruder", years: "Venedig", bio: "Hat 14 Jahre lang Grundstücke am Canal Grande zusammengekauft.", followers: "1.402", color: "#3d4a2f", archive: true },
-  "alvise.cuccina": { name: "Alvise Cuccina", role: "Bruder", years: "Venedig", bio: "Pate von Veroneses Tochter (1572). Bester Freund des Meisters.", followers: "988", color: "#2f3d4a", archive: true },
+  "girolamo.cuccina": { name: "Girolamo Cuccina", role: "Vater von Zuan' Antonio, Alvise und Antonio", years: "Venedig", bio: "Hat 14 Jahre lang Grundstücke am Canal Grande zusammengekauft und 1559 bis 1563 den Palazzo gebaut.", followers: "1.402", color: "#3d4a2f", archive: true },
+  "antonio.cuccina": { name: "Antonio Cuccina", role: "Alvises jüngerer Bruder", years: "† 1572", bio: "Der Jüngste der drei Brüder. Im Juli 1572 kam das Fieber, im August war ich weg. Mit 28.", followers: "988", color: "#2f3d4a", archive: true },
   "francesco.dimutti": { name: "Francesco di Mutti", role: "Zuannas Vater", years: "Venedig", bio: "Importmonopol für Cochenille. Rot ist mein Gold.", followers: "2.050", color: "#7a1a1a", archive: true },
   "la.balia": { name: "La Balia", role: "Amme", years: "Palazzo Cuccina", bio: "Trägt das Baby, putzt die Fenster, kriegt die Reste.", followers: "12", color: "#6b6050", archive: true },
   "fides.official": { name: "Fides", role: "Tugend · Der Glaube", years: "im Bild", bio: "Steh im Familienbild. Kopf wurde beim Malen gerade gerückt. 😇", followers: "777", color: "#8a7a3a", archive: true },
@@ -58,13 +58,13 @@ window.POSTS = [
     caption: "Neues Zuhause 🏛️ Endlich fertig, direkt am Canal Grande. #palazzogoals",
     seals: 1204, daggers: 31,
     comments: [
-      { u: "girolamo.cuccina", t: "seal", x: "14 Jahre Grundstücke zusammengekauft, Bruder. You're welcome! 😘" },
+      { u: "girolamo.cuccina", t: "seal", x: "14 Jahre Grundstücke zusammengekauft, Kinder. You're welcome! 😘" },
       { u: "paolo.veronese", t: "seal", x: "Den mal ich euch mal von der Gondel aus." },
       { u: "la.balia", t: "dagger", x: "Und wer putzt die 60 Fenster? Genau. 🤬" },
       { u: "caritas.official", t: "dagger", x: "Und an die Armen denkt ihr auch? 😇" },
-      { u: "antonio.cuccina", t: "seal", x: "Mein Palazzo, mein Kanal, meine Frau, mein Block...! 🎤", jump: true }
+      { u: "alvise.cuccina", t: "seal", x: "Mein Palazzo, mein Kanal, meine Frau, mein Block...! 🎤", jump: true }
     ] },
-  { id: "a1", user: "antonio.cuccina", img: "img/antonio_01_shipment.jpg", place: "Rialto, Venedig", year: "1560er",
+  { id: "a1", user: "alvise.cuccina", img: "img/alvise_01_shipment.jpg", place: "Rialto, Venedig", year: "1560er",
     truth: "silver", story: "Zuannas Vater Francesco di Mutti hielt mit seinem Partner Venturino Cornovì dalla Vecchia das Importmonopol für Cochenille, den teuersten roten Farbstoff der Zeit. Genau dieses Rot leuchtet in Zuannas Kleid.",
     source: "Giebe, Fuhrmann, Herm: Der Cuccina-Zyklus, Dresden 2018, S. 88",
     caption: "Ladung angekommen 🚢 Cochenille aus Übersee. Wer hat, der kann.\n Von wegen orange is the new black... #redisthenewgold",
@@ -106,19 +106,19 @@ window.POSTS = [
     caption: "Mein Gedichtband ist raus 📜 Terze rime, frisch aus der Druckerei. #poesie #venezia",
     seals: 4402, daggers: 690,
     comments: [
-      { u: "zuanna.cuccina", t: "dagger", x: "Yo, Antonio. Wir müssen reden..." },
+      { u: "zuanna.cuccina", t: "dagger", x: "Yo, Alvise. Wir müssen reden..." },
       { u: "paolo.veronese", t: "seal", x: "Endlich jemand, der mit Worten malt. Schwester im Herzen... ❤️" },
       { u: "fides.official", t: "dagger", x: "So viel Leidenschaft ... ich bin raus." },
       { u: "inquisition_venezia", t: "dagger", x: "Interessante Lektüre. Wir lesen mit. 📝" },
-      { u: "antonio.cuccina", t: "seal", x: "Lese ich heute Nacht. Rein literarisch.", jump: true }
+      { u: "alvise.cuccina", t: "seal", x: "Lese ich heute Nacht. Rein literarisch.", jump: true }
     ] },
-  { id: "a2", user: "antonio.cuccina", img: "img/antonio_02_gift.jpg", place: "Venedig", year: "1570er",
+  { id: "a2", user: "alvise.cuccina", img: "img/alvise_02_gift.jpg", place: "Venedig", year: "1570er",
     caption: "Ein kleines Geschenk für eine gute Bekannte. Seide aus Lucca, nur das Beste. 😏 #geschäftlich",
     seals: 87, daggers: 1204,
     comments: [
       { u: "veronica.franco", t: "seal", x: "Passt perfekt, Tesoro 💋 Kann es kaum erwarten bis nächsten Sonntag 😘" },
-      { u: "zuanna.cuccina", t: "dagger", x: "WELCHE „Bekannte“, Antonio?? „Geschäftlich unterwegs“, ja?" },
-      { u: "alvise.cuccina", t: "dagger", x: "Oida... das sieht ganz Venedig." },
+      { u: "zuanna.cuccina", t: "dagger", x: "WELCHE „Bekannte“, Alvise?? „Geschäftlich unterwegs“, ja?" },
+      { u: "antonio.cuccina", t: "dagger", x: "Oida... das sieht ganz Venedig." },
       { u: "fides.official", t: "dagger", x: "Ich stehe in eurem Familienbild. Nur zur Erinnerung. 😇" },
       { u: "inquisition_venezia", t: "dagger", x: "Ehebruch? Notiert. 📝", jump: true }
     ] },
@@ -128,7 +128,7 @@ window.POSTS = [
     caption: "Vorladung. Signora Veronica Franco: Hexerei und unsittliches Leben werden Ihnen zur Last gelegt. Erscheinen Sie vor dem Tribunal. #protokoll",
     seals: 3, daggers: 2580,
     comments: [
-      { u: "antonio.cuccina", t: "dagger", x: "Ich kenne die Dame kaum. Wirklich." },
+      { u: "alvise.cuccina", t: "dagger", x: "Ich kenne die Dame kaum. Wirklich." },
       { u: "zuanna.cuccina", t: "seal", x: "Ich sag nix. Ich trink nur meinen Wein. 🍷" },
       { u: "paolo.veronese", t: "dagger", x: "Ihr schon wieder." },
       { u: "fides.official", t: "dagger", x: "Glaube bin immer noch ich." },
@@ -141,8 +141,8 @@ window.POSTS = [
     seals: 6120, daggers: 404,
     comments: [
       { u: "inquisition_venezia", t: "dagger", x: "Wir sehen uns." },
-      { u: "antonio.cuccina", t: "seal", x: "Wusste ich doch. 🌹" },
-      { u: "zuanna.cuccina", t: "dagger", x: "@antonio.cuccina Du schläfst heute im Lager." },
+      { u: "alvise.cuccina", t: "seal", x: "Wusste ich doch. 🌹" },
+      { u: "zuanna.cuccina", t: "dagger", x: "@alvise.cuccina Du schläfst heute im Lager." },
       { u: "la.balia", t: "seal", x: "Respekt, Signora." },
       { u: "paolo.veronese", t: "seal", x: "Glückwunsch! Ich hatte 1573 weniger Glück. 🙄", jump: true }
     ] },
@@ -184,7 +184,7 @@ window.POSTS = [
       { u: "francesco.dimutti", t: "seal", x: "Brot?? Ich hab dir doch Rebhühner geschickt, Tochter. 😅" },
       { u: "paolo.veronese", t: "seal", x: "Dieses Licht auf dem Wein... darf ich das malen?" },
       { u: "la.balia", t: "dagger", x: "Und die Reste bekommt wieder die Amme." },
-      { u: "antonio.cuccina", t: "seal", x: "Tut mir leid, dass ich nicht da war... geschäftlich unterwegs." }
+      { u: "alvise.cuccina", t: "seal", x: "Tut mir leid, dass ich nicht da war... geschäftlich unterwegs." }
     ] },
   { id: "inq2", user: "inquisition_venezia", img: "img/inquisition_02_record-1573.jpg", place: "Sant'Uffizio, Venedig", year: "1573",
     truth: "gold", story: "Am 18. Juli 1573 musste Veronese sein „Abendmahl“ vor der Inquisition verteidigen: Narren, Hunde, Betrunkene. Statt zu übermalen, gab er dem Bild einfach einen neuen Titel.",
@@ -194,7 +194,7 @@ window.POSTS = [
     comments: [
       { u: "paolo.veronese", t: "dagger", x: "Dann heißt es halt „Gastmahl im Hause des Levi“. Zufrieden?" },
       { u: "veronica.franco", t: "dagger", x: "Lasst den Mann malen. 🙄" },
-      { u: "antonio.cuccina", t: "dagger", x: "@paolo.veronese Wir stehen hinter dir, Digga." },
+      { u: "alvise.cuccina", t: "dagger", x: "@paolo.veronese Wir stehen hinter dir, Digga." },
       { u: "fides.official", t: "dagger", x: "Der Hund bleibt. Anweisung von oben... 💯" },
       { u: "zuanna.cuccina", t: "dagger", x: "Ihr wieder... 🤦‍♀️" }
     ] }
@@ -215,13 +215,13 @@ window.PAINTING = {
     engel:     { name: "Engel", cx: 24.5, cy: 30, rx: 4.5, ry: 13 },
     johannes:  { name: "Hl. Johannes der Täufer", cx: 10, cy: 64, rx: 7, ry: 33 },
     hieronymus:{ name: "Hl. Hieronymus", cx: 24, cy: 60, rx: 7, ry: 30 },
-    zuanantonio:{ name: "Zuan' Antonio Cuccina", cx: 45.5, cy: 20, rx: 4.5, ry: 13, note: "Bruder. Kein Account." },
+    zuanantonio:{ name: "Zuan' Antonio Cuccina", cx: 45.5, cy: 20, rx: 4.5, ry: 13, note: "Ältester Bruder. Kein Account." },
     alvise:    { name: "Alvise Cuccina", u: "alvise.cuccina", cx: 44, cy: 46, rx: 6, ry: 20, head: [42.5, 33] },
     fides:     { name: "Fides · Der Glaube", u: "fides.official", cx: 54, cy: 22, rx: 8, ry: 20, head: [53, 11] },
     spes:      { name: "Spes · Die Hoffnung", cx: 65, cy: 22, rx: 5.5, ry: 16, note: "Hofft noch auf einen Account." },
     caritas:   { name: "Caritas · Die Liebe", u: "caritas.official", cx: 74, cy: 26, rx: 6, ry: 22, head: [72.7, 16] },
     zuanna:    { name: "Zuanna Cuccina", u: "zuanna.cuccina", cx: 55, cy: 58, rx: 9, ry: 38, head: [53, 32] },
-    antonio:   { name: "Antonio Cuccina", u: "antonio.cuccina", cx: 78, cy: 64, rx: 10, ry: 32, head: [77.5, 40] },
+    antonio:   { name: "Antonio Cuccina", u: "alvise.cuccina", cx: 78, cy: 64, rx: 10, ry: 32, head: [77.5, 40] },
     francesco: { name: "Francesco (?)", cx: 38.5, cy: 74, rx: 4.5, ry: 22, head: [37.3, 57] },
     domenico:  { name: "Domenico (?)", cx: 44.5, cy: 55, rx: 2.5, ry: 8 },
     marietta:  { name: "Marietta", cx: 48.5, cy: 49, rx: 3.3, ry: 13 },
@@ -248,7 +248,7 @@ window.PAINTING = {
     "veronica.franco": { note: "Nicht im Bild. Natürlich nicht." },
     "inquisition_venezia": { note: "Nicht im Bild. Zum Glück." },
     "antonio.maria.cuccina": { fig: "francesco", note: "Noch nicht geboren. Aber Papa Francesco steht schon da." },
-    "girolamo.cuccina": { fig: "girolamo", note: "Nicht im Bild. Nur sein Neffe und Namensvetter." },
+    "girolamo.cuccina": { fig: "girolamo", note: "Nicht im Bild. Nur sein Enkel und Namensvetter." },
     "francesco.dimutti": { fig: "dress", note: "Nicht im Bild. Aber sein Rot." },
     "mercante.rivale": { note: "Nicht im Bild. Wer bist du überhaupt?" },
     "duca.di.modena": { note: "Nicht im Bild. Hatte es dafür hundert Jahre an der Wand." }

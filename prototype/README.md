@@ -18,8 +18,8 @@ Klickbarer Prototyp (Variante 2: Web-App per QR-Code) für die Projektarbeit26, 
 ## Lokal ansehen
 Im Ordner `prototype/`: `python3 -m http.server` und dann http://localhost:8000 öffnen.
 
-## Klickpfad fürs Video (ca. 3:15 Min.)
-Grid → Zuanna „Neues Zuhause“ → @antonio.cuccina → „Ladung“ → @paolo.veronese → „Planänderung“ → @zuanna.cuccina → „Familienbild“ → @veronica.franco → „Terze rime“ → @antonio.cuccina → „Geschenk“ → @inquisition_venezia → „Vorladung 1580“ → @veronica.franco → „Freigesprochen“ → @paolo.veronese → „Letztes Bild“ → @antonio.maria.cuccina → „Endlich adelig“ → @familia.cuccina → „stillgelegt 1748“.
+## Klickpfad fürs Video (ca. 3:30 Min.)
+Grid → Zuanna „Neues Zuhause“ → @alvise.cuccina → „Ladung“ → @paolo.veronese → „Planänderung“ → @zuanna.cuccina → „Familienbild“ → @veronica.franco → „Terze rime“ → @alvise.cuccina → „Geschenk“ → @inquisition_venezia → „Vorladung 1580“ → @veronica.franco → „Freigesprochen“ → @paolo.veronese → „Letztes Bild“ → @antonio.maria.cuccina → „Endlich adelig“ → @familia.cuccina → „stillgelegt 1748“ → @familia.cuccina (Profil) → Münze antippen → Gemälde: „Die ganze Familie. Fast.“
 Der Startpost von Zuanna ist immer im Grid.
 
 ## GitHub Pages
